@@ -1,0 +1,256 @@
+{
+ "actualizado": 1795888897862,
+ "servidor": {
+  "direccion": "rails-accesses.tun.ply.gg:3411",
+  "version": "Minecraft 1.21.11 · Fabric",
+  "horario": [
+   "Lunes a viernes · 18:00 – 1:00",
+   "Sábados · 14:00 – 23:00",
+   "Domingos · cerrado"
+  ]
+ },
+ "mostrar_launcher": false,
+ "enlaces": {
+  "discord": "",
+  "youtube": ""
+ },
+ "normas": [],
+ "comandos": [
+  [
+   "/misiones",
+   "Tablón con tus 3 misiones diarias"
+  ],
+  [
+   "/principal",
+   "La misión principal de hoy, su premio y cómo vas en la semana"
+  ],
+  [
+   "/mercado",
+   "Compra y vende objetos a otros jugadores"
+  ],
+  [
+   "/tienda",
+   "La tienda del servidor"
+  ],
+  [
+   "/vender",
+   "Vender objetos a la tienda"
+  ],
+  [
+   "/dinero",
+   "Tu saldo de Terras"
+  ],
+  [
+   "/pagar <jugador> <cantidad>",
+   "Pagar Terras a otro jugador"
+  ],
+  [
+   "/clan",
+   "Tu clan: crear, invitar, banco, permisos de tus bases y clasificación"
+  ],
+  [
+   "/proteccion pala",
+   "La pala para proteger tu terreno (y /proteccion ver para ver los bordes)"
+  ],
+  [
+   "/ruletas",
+   "El historial de todas las ruletas que han salido"
+  ],
+  [
+   "/ticket",
+   "Pedir ayuda a los admins (también /help o /ayuda)"
+  ]
+ ],
+ "crafteos": [
+  {
+   "id": "bolsa_cuero",
+   "nombre": "Bolsa de Cuero",
+   "ingredientes": [
+    {
+     "cantidad": 6,
+     "nombre": "Cuero"
+    },
+    {
+     "cantidad": 1,
+     "nombre": "Hilo"
+    },
+    {
+     "cantidad": 1,
+     "nombre": "Esencia maldita"
+    }
+   ],
+   "imagen": "bolsa_cuero.png",
+   "descripcion": [
+    "La primera bolsa de almacenamiento."
+   ]
+  }
+ ],
+ "bestiario": {
+  "descubiertas": [
+   {
+    "id": "espectro_maldito",
+    "nombre": "Espectro Maldito",
+    "color": "#b98cff",
+    "zona": "La isla",
+    "vida": 40,
+    "dano": 3.5
+   },
+   {
+    "id": "arquero_espectral",
+    "nombre": "Arquero Espectral",
+    "color": "#b98cff",
+    "zona": "La isla",
+    "vida": 40,
+    "dano": 2
+   },
+   {
+    "id": "tejedora_sombras",
+    "nombre": "Tejedora de Sombras",
+    "color": "#b98cff",
+    "zona": "La isla",
+    "vida": 55,
+    "dano": 3
+   }
+  ],
+  "sin_descubrir": 28
+ },
+ "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "BOLSA DE CUERO",
+   "texto": [
+    "La primera bolsa de almacenamiento.",
+    "Ya se puede fabricar en la mesa de trabajo."
+   ],
+   "cuando": 1795887663697
+  },
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "CREEPERS ELÉCTRICOS",
+   "texto": [
+    "Todos los creepers nacen electrificados.",
+    "Sus explosiones son el doble de fuertes."
+   ],
+   "cuando": 1795885407539
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Hola",
+   "texto": [],
+   "cuando": 1795879105775
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Pero la queria tanto",
+   "texto": [
+    "Que 1 min con ella, era 1h para mi"
+   ],
+   "cuando": 1795822981181
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Bait",
+   "texto": [
+    "Jajajaja bait lol"
+   ],
+   "cuando": 1795820594180
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Subid por encima de Y 250",
+   "texto": [
+    "El Rey Oscuro alza su mano sobre la isla...",
+    "Tenéis 5:00 para subir por encima de Y 250.",
+    "Después, durante 2:00, quien esté por debajo sufrirá."
+   ],
+   "cuando": 1795814950345
+  },
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "EL GUARDIÁN DESPIERTA",
+   "texto": [
+    "Mientras haya alguien en la Oscuridad Profunda, cada 30 minutos",
+    "hay un 15 % de que un Warden salga cerca."
+   ],
+   "cuando": 1795806216440
+  },
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "COSECHAS POBRES",
+   "texto": [
+    "Cada cultivo tiene un 50 % de no soltar nada al recogerlo."
+   ],
+   "cuando": 1795806149590
+  },
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "PECES VENENOSOS",
+   "texto": [
+    "Los peces globo hacen el doble de daño."
+   ],
+   "cuando": 1795804527743
+  },
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "LOS MALDITOS DE LA ISLA",
+   "texto": [
+    "El Espectro maldito (hambre y debilidad), el Arquero espectral",
+    "y la Tejedora de sombras (veneno) ya rondan la isla."
+   ],
+   "cuando": 1795803225492
+  },
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "SIN ALDEANOS",
+   "texto": [
+    "Los aldeanos ya no aparecen por sí solos.",
+    "Cuida a los que tengas: no vendrán más."
+   ],
+   "cuando": 1795802024143
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "BIENVENIDOS A CRAFTTERRA",
+   "texto": [
+    "Nos hemos estrellado en una isla desconocida en busqueda de respuestas, ahora tenemos que vivir con las consecuencias, las barreras no nos dejaran salir de esta isla"
+   ],
+   "cuando": 1795801724454
+  }
+ ]
+}

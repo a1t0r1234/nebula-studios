@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CraftTerra · Nebula Studios</title>
+<meta name="description" content="CraftTerra, la Era del Rey Oscuro: estado del servidor, normas, bestiario, ruletas, comandos y crafteos.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Silkscreen&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="cab">
+  <div class="envolver">
+    <a class="marca" href="index.html"><img src="img/nebula.png" alt=""><span>NEBULA STUDIOS</span></a>
+    <nav aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a class="activo" href="index.html#servidores">Servidores</a>
+      <a class="boton claro" id="bDiscord" href="#" hidden>Únete al Discord</a>
+    </nav>
+  </div>
+</header>
+
+<section class="cabsrv">
+  <div class="envolver">
+    <span class="migas"><a href="index.html#servidores">Servidores</a> / <span style="color:var(--texto)">CraftTerra</span></span>
+    <img class="bannerg" src="img/craftterra.png" alt="CraftTerra · La Era del Rey Oscuro">
+    <div class="cifras">
+      <div class="cifra"><span class="et">ESTADO</span><b id="cEstado" style="display:flex;align-items:center;gap:10px">…</b><small id="cEstadoTxt"></small></div>
+      <div class="cifra"><span class="et">JUGADORES</span><b id="cJug">–</b><div class="barrita"><div id="cBarra"></div></div></div>
+      <div class="cifra"><span class="et">VERSIÓN</span><b style="font-size:20px" id="cVersion">1.21.11</b><small>Con el modpack de CraftTerra</small></div>
+      <div class="cifra"><span class="et">HORARIO</span><small id="cHorario" style="color:var(--texto);font-size:15px;line-height:1.6"></small></div>
+    </div>
+    <div class="direccion">
+      <div style="min-width:0"><small>Cómo entrar: instala el modpack de CraftTerra y conéctate a</small><code id="cDir"></code></div>
+      <button class="boton" id="bCopiar" type="button">Copiar dirección</button>
+    </div>
+  </div>
+</section>
+
+<main class="envolver">
+  <nav class="pestanas" aria-label="Secciones" style="margin-top:28px">
+    <button type="button" data-p="normas">Normas</button>
+    <button type="button" data-p="bestiario">Bestiario</button>
+    <button type="button" data-p="ruletas">Ruletas</button>
+    <button type="button" data-p="comandos">Comandos</button>
+    <button type="button" data-p="crafteos">Crafteos</button>
+    <button type="button" data-p="enlaces">Discord y YouTube</button>
+  </nav>
+  <section class="panel" id="p-normas"><h2>Normas</h2><div id="lNormas" style="display:flex;flex-direction:column;gap:12px;max-width:780px"></div></section>
+  <section class="panel" id="p-bestiario" hidden><div class="titsec"><h2>Bestiario</h2><p id="tBest"></p></div><div class="rejilla" id="lBest"></div></section>
+  <section class="panel" id="p-ruletas" hidden><h2>Historial de ruletas</h2><div id="lRul" style="display:flex;flex-direction:column;gap:12px;max-width:860px"></div></section>
+  <section class="panel" id="p-comandos" hidden><h2>Comandos</h2><div id="lCmd" style="display:flex;flex-direction:column;gap:10px;max-width:900px"></div></section>
+  <section class="panel" id="p-crafteos" hidden><div class="titsec"><h2>Crafteos descubiertos</h2><p>Las recetas especiales se desbloquean con la ruleta celeste. Se fabrican en la mesa de crafteo, tal cual la foto.</p></div><div id="lCraft" style="display:flex;flex-direction:column;gap:16px"></div></section>
+  <section class="panel" id="p-enlaces" hidden><h2>Discord y YouTube</h2><div class="enlaces" id="lEnl"></div></section>
+</main>
+
+<footer class="pie"><div class="envolver"><span>© 2026 Nebula Studios · No afiliado con Mojang ni Microsoft.</span><span id="actualizado"></span></div></footer>
+<script src="app.js"></script>
+<script>paginaCraftTerra();</script>
+</body>
+</html>

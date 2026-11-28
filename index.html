@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nebula Studios</title>
+<meta name="description" content="Nebula Studios: servidores de Minecraft con historia propia. Jefes, dimensiones y eventos en directo.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=Silkscreen&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="cab">
+  <div class="envolver">
+    <a class="marca" href="index.html"><img src="img/nebula.png" alt=""><span>NEBULA STUDIOS</span></a>
+    <nav aria-label="Principal">
+      <a class="activo" href="index.html">Inicio</a>
+      <a href="#servidores">Servidores</a>
+      <a class="boton claro" id="bDiscord" href="#" hidden>Únete al Discord</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="envolver heroe">
+    <div class="txt">
+      <span class="etiqueta">ESTUDIO DE SERVIDORES DE MINECRAFT</span>
+      <h1>Mundos con historia, hechos a mano.</h1>
+      <p>En Nebula Studios creamos servidores con su propia historia: jefes enormes, dimensiones nuevas, eventos en directo y un mundo que cambia cada semana.</p>
+      <div class="botones">
+        <a class="boton" href="#servidores">Ver servidores</a>
+        <a class="boton borde" id="bYoutube" href="#" hidden>Canal de YouTube</a>
+      </div>
+    </div>
+    <div class="logo"><img src="img/nebula.png" alt="Logotipo de Nebula Studios"></div>
+  </section>
+
+  <section class="banda" id="servidores">
+    <div class="envolver seccion">
+      <div class="titsec">
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <span class="etiqueta" style="color:var(--rosa)">SERVIDORES DEL ESTUDIO</span>
+          <h2>Elige tu mundo</h2>
+        </div>
+        <p>Cada servidor tiene su página con el estado en directo, las normas, el bestiario y todo lo que necesitas para entrar.</p>
+      </div>
+      <div class="servidores">
+        <a class="servidor" href="craftterra.html">
+          <div class="ban"><img src="img/craftterra.png" alt="CraftTerra · La Era del Rey Oscuro"></div>
+          <div class="pie">
+            <div><b>CraftTerra</b><small>Supervivencia por temporadas · Minecraft 1.21.11 · modpack propio</small></div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+              <span class="estado" id="estado"><i></i><span>Comprobando…</span></span>
+              <span class="boton">Entrar a CraftTerra →</span>
+            </div>
+          </div>
+        </a>
+        <div class="pronto"><span class="etiqueta" style="color:var(--tenue)">PRÓXIMAMENTE</span><b>Nuevo servidor</b><span>Cuando el estudio abra otro mundo, aparecerá aquí.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="envolver seccion" id="lanzador" hidden>
+    <div class="lanzador">
+      <img src="img/nebula.png" alt="">
+      <div class="txt">
+        <h2 style="font-size:34px">Nebula Launcher</h2>
+        <p>El lanzador del estudio: instala el modpack de cada servidor, se actualiza solo y entra con un clic. Para Windows y cuentas de Minecraft Java.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;flex:1 1 200px">
+        <a class="boton claro" style="text-align:center" href="https://github.com/a1t0r1234/NebulaLauncher/releases/latest">Descargar para Windows</a>
+        <small style="color:var(--tenue);text-align:center">Gratis</small>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie"><div class="envolver"><span>© 2026 Nebula Studios · No afiliado con Mojang ni Microsoft.</span><span id="redes"></span></div></footer>
+<script src="app.js"></script>
+<script>portada();</script>
+</body>
+</html>
