@@ -1,5 +1,5 @@
 {
- "actualizado": 1795888897862,
+ "actualizado": 1795962073438,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -63,8 +63,6 @@
  ],
  "crafteos": [
   {
-   "id": "bolsa_cuero",
-   "nombre": "Bolsa de Cuero",
    "ingredientes": [
     {
      "cantidad": 6,
@@ -80,6 +78,8 @@
     }
    ],
    "imagen": "bolsa_cuero.png",
+   "id": "bolsa_cuero",
+   "nombre": "Bolsa de Cuero",
    "descripcion": [
     "La primera bolsa de almacenamiento."
    ]
@@ -115,6 +115,17 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Hola",
+   "texto": [
+    "Bienvenido al server"
+   ],
+   "cuando": 1795961557040
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
