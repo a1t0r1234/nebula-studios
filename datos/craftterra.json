@@ -1,5 +1,5 @@
 {
- "actualizado": 1795962073438,
+ "actualizado": 1795983073774,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,18 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "COFRE REFORZADO",
+   "texto": [
+    "Un cofre con dueño, aliados y contraseña.",
+    "Ya se puede fabricar en la mesa de trabajo."
+   ],
+   "cuando": 1795982979034
+  },
   {
    "color": "verde",
    "nombre": "Verde",
