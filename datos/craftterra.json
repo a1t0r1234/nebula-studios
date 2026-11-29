@@ -1,5 +1,5 @@
 {
- "actualizado": 1795983073774,
+ "actualizado": 1795984273772,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,19 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "CREEPER DE PASTO",
+   "texto": [
+    "Creeper de Pasto · ya aparece por la isla.",
+    "Se esconde en la hierba: al romper hierba alta puede salirte uno",
+    "justo al lado. No rompe bloques al explotar, pero hace daño."
+   ],
+   "cuando": 1795984217279
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
