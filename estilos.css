@@ -100,6 +100,9 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.01em;text
 .receta h3{font-size:22px}
 .receta ul{margin:0;padding-left:18px;color:var(--suave)}
 .receta p{margin:0;color:var(--suave)}
+.cadena{display:flex;flex-direction:column;gap:12px;padding:18px;border:1px solid var(--borde);border-radius:20px;background:var(--fondo2)}
+.cadena>h3{font-size:24px}.cadena>p{margin:0;color:var(--suave)}
+.paso{font-family:Silkscreen,monospace;font-size:12px;letter-spacing:.12em;color:var(--cian)}
 .enlaces{display:flex;flex-wrap:wrap;gap:16px}
 .enlaces a{flex:1 1 280px;text-decoration:none;color:var(--texto);border:1px solid var(--borde);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:6px}
 .enlaces a b{font-family:"Space Grotesk",sans-serif;font-size:24px}

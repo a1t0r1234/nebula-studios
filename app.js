@@ -108,6 +108,23 @@ async function paginaCraftTerra() {
   // crafteos (con la foto de la mesa de crafteo)
   if (!d.crafteos.length) $('lCraft').appendChild(el('div', 'vacio', 'Aún no se ha descubierto ninguna receta especial.'));
   d.crafteos.forEach(k => {
+    if (k.pasos) {                                                     // una mejora: paso a paso
+      const c = el('div', 'cadena');
+      c.appendChild(el('h3', null, k.nombre));
+      (k.descripcion || []).forEach(x => c.appendChild(el('p', null, x)));
+      k.pasos.forEach((p, i) => {
+        const f = el('div', 'receta');
+        const img = el('img'); img.src = 'recetas/' + p.imagen; img.alt = 'Paso ' + (i + 1) + ': ' + p.titulo; img.loading = 'lazy';
+        const t = el('div', 'txt');
+        t.append(el('span', 'paso', 'PASO ' + (i + 1) + ' · ' + p.como.toUpperCase()), el('h3', null, p.titulo));
+        const ul = el('ul'); (p.ingredientes || []).forEach(x => ul.appendChild(el('li', null, x.cantidad + ' × ' + x.nombre)));
+        t.append(el('span', null, 'Necesitas:'), ul);
+        if (p.nota) t.appendChild(el('p', null, p.nota));
+        f.append(img, t); c.appendChild(f);
+      });
+      $('lCraft').appendChild(c);
+      return;
+    }
     const f = el('div', 'receta');
     const img = el('img'); img.src = 'recetas/' + k.imagen; img.alt = 'Receta de ' + k.nombre + ' en la mesa de crafteo'; img.loading = 'lazy';
     const t = el('div', 'txt'); t.appendChild(el('h3', null, k.nombre));
