@@ -1,5 +1,5 @@
 {
- "actualizado": 1796068278021,
+ "actualizado": 1796068873288,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,19 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "PICO DEL MINERO INCANSABLE",
+   "texto": [
+    "Pico del Minero Incansable (Forja Ancestral)",
+    "Con: 1 Pico de diamante, 8 Esencia maldita, 4 Bloque de redstone.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796068767986
+  },
   {
    "color": "verde",
    "nombre": "Verde",
