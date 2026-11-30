@@ -1,5 +1,5 @@
 {
- "actualizado": 1796068873288,
+ "actualizado": 1796072473464,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,21 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "azul",
+   "nombre": "Azul",
+   "categoria": "NUEVAS ESTRUCTURAS",
+   "hex": "#3c6eff",
+   "titulo": "MAZMORRA",
+   "texto": [
+    "Se ha abierto la Torre del Hechicero.",
+    "Ocho plantas de magia prohibida flotando sobre el vacío.",
+    "En lo más alto espera el Grimorio del Hechicero.",
+    "Hay una entrada en cada zona (mira la barra de arriba).",
+    "Al entrar el primero, quedan 30 minutos; luego se cierra y os echa."
+   ],
+   "cuando": 1796071926497
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
