@@ -1,5 +1,5 @@
 {
- "actualizado": 1796079080426,
+ "actualizado": 1796079673509,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,45 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Nadie seguirá donde está",
+   "texto": [
+    "El Rey Oscuro mueve sus piezas...",
+    "En 1:00 todos cambiaréis de sitio con otro jugador."
+   ],
+   "cuando": 1796079609276
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Vuestras armaduras ya no os protegen",
+   "texto": [
+    "El Rey Oscuro os despoja de vuestras armaduras...",
+    "Durante 10:00 llevaréis cuero (y no os lo podréis quitar).",
+    "Cada 45 segundos saldrán un creeper, un zombi y un esqueleto a vuestro lado. Tienen 1 de vida.",
+    "Al acabar, recuperaréis vuestra armadura."
+   ],
+   "cuando": 1796079589630
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Bajad a Y -1 o más abajo",
+   "texto": [
+    "El Rey Oscuro hunde su mano en la tierra...",
+    "Tenéis 5:00 para bajar a Y -1 o más abajo.",
+    "Después, durante 2:00, quien siga arriba sufrirá."
+   ],
+   "cuando": 1796079226034
+  },
   {
    "color": "roja",
    "nombre": "Roja",
