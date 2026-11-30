@@ -1,5 +1,5 @@
 {
- "actualizado": 1795990273711,
+ "actualizado": 1796067074948,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,17 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "LAS BARRERAS SE ABREN",
+   "texto": [
+    "Ahora ya podreis visitaros y crearos vuestros propios clanes con gente de otras zonas..."
+   ],
+   "cuando": 1796066679431
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
