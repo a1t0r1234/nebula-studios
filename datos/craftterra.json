@@ -1,5 +1,5 @@
 {
- "actualizado": 1796078480648,
+ "actualizado": 1796079080426,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,32 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Subid por encima de Y 250",
+   "texto": [
+    "El Rey Oscuro alza su mano sobre la isla...",
+    "Tenéis 5:00 para subir por encima de Y 250.",
+    "Después, durante 2:00, quien esté por debajo sufrirá."
+   ],
+   "cuando": 1796079027039
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "CAÑA DEL TESORO",
+   "texto": [
+    "Caña del Tesoro (Forja Ancestral)",
+    "Con: 1 Caña de pescar, 8 Esencia maldita, 4 Concha de nautilo.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796078803879
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
