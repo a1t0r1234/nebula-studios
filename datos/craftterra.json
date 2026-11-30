@@ -1,5 +1,5 @@
 {
- "actualizado": 1796067074948,
+ "actualizado": 1796068278021,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,17 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "El pueblo principal ha sido desbloqueado",
+   "texto": [
+    "Podeis encontrarlo en 2548 76 2714, id y podreis encontrar a pueblerinos con misiones especiales y tradeos especiales de los propios ciudadanos"
+   ],
+   "cuando": 1796068043582
+  },
   {
    "color": "verde",
    "nombre": "Verde",
