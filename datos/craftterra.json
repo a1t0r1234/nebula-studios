@@ -1,5 +1,5 @@
 {
- "actualizado": 1796072473464,
+ "actualizado": 1796078480648,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,17 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "Señor De Las Sombras",
+   "texto": [
+    "Se ha encontrado un Altar Extraño en: 2737 88 2696"
+   ],
+   "cuando": 1796077965549
+  },
   {
    "color": "azul",
    "nombre": "Azul",
