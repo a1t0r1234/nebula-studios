@@ -1,5 +1,5 @@
 {
- "actualizado": 1796167877768,
+ "actualizado": 1796168474183,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -205,6 +205,17 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Hay nuevas cosas en la tienda",
+   "texto": [
+    "Haz /tienda para ver lo nuevo"
+   ],
+   "cuando": 1796168081233
+  },
   {
    "color": "verde",
    "nombre": "Verde",
