@@ -1,5 +1,5 @@
 {
- "actualizado": 1796079673509,
+ "actualizado": 1796155275005,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,17 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Jajaja bait",
+   "texto": [
+    "ADIVINEN QUIEN HA VUELTO, HA VUELTO OTRA VEZ :D"
+   ],
+   "cuando": 1796154951454
+  },
   {
    "color": "roja",
    "nombre": "Roja",
