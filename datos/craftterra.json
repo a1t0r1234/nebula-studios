@@ -1,5 +1,5 @@
 {
- "actualizado": 1796163077858,
+ "actualizado": 1796166679324,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -83,6 +83,96 @@
    "descripcion": [
     "La primera bolsa de almacenamiento."
    ]
+  },
+  {
+   "ingredientes": [
+    {
+     "cantidad": 4,
+     "nombre": "Ceniza Viva"
+    },
+    {
+     "cantidad": 4,
+     "nombre": "Núcleo de Magma"
+    },
+    {
+     "cantidad": 1,
+     "nombre": "Bolsa de Cuero"
+    }
+   ],
+   "imagen": "bolsa_reforzada.png",
+   "id": "bolsa_reforzada",
+   "nombre": "Bolsa Reforzada",
+   "descripcion": [
+    "Más huecos que la de cuero (se hace con ella)."
+   ]
+  },
+  {
+   "id": "mejora_espectral",
+   "nombre": "Mejora Espectral",
+   "imagen": "mejora_espectral_1.png",
+   "pasos": [
+    {
+     "ingredientes": [
+      {
+       "cantidad": 9,
+       "nombre": "Lágrima de Sombra"
+      }
+     ],
+     "imagen": "mejora_espectral_1.png",
+     "titulo": "Lágrimas de Sombra compactadas",
+     "como": "Mesa de crafteo"
+    },
+    {
+     "ingredientes": [
+      {
+       "cantidad": 4,
+       "nombre": "Lágrimas de Sombra compactadas"
+      }
+     ],
+     "imagen": "mejora_espectral_2.png",
+     "titulo": "Lingote Espectral",
+     "como": "Mesa de crafteo"
+    },
+    {
+     "ingredientes": [
+      {
+       "cantidad": 5,
+       "nombre": "Ojo Espectral"
+      },
+      {
+       "cantidad": 1,
+       "nombre": "Diamante"
+      }
+     ],
+     "imagen": "mejora_espectral_3.png",
+     "titulo": "Plantilla de mejora Espectral",
+     "como": "Mesa de crafteo"
+    },
+    {
+     "ingredientes": [
+      {
+       "cantidad": 1,
+       "nombre": "Plantilla de mejora Espectral"
+      },
+      {
+       "cantidad": 1,
+       "nombre": "Peto de diamante"
+      },
+      {
+       "cantidad": 1,
+       "nombre": "Lingote Espectral"
+      }
+     ],
+     "imagen": "mejora_espectral_4.png",
+     "titulo": "Pechera Espectral",
+     "como": "Mesa de herrería",
+     "nota": "Igual con cada pieza: Casco Espectral, Pechera Espectral, Pantalones Espectrales, Botas Espectrales, Pico Espectral, Hacha Espectral, Pala Espectral"
+    }
+   ],
+   "ingredientes": [],
+   "descripcion": [
+    "Mejora las piezas de diamante en 4 pasos."
+   ]
   }
  ],
  "bestiario": {
@@ -115,6 +205,34 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "MEJORA ESPECTRAL",
+   "texto": [
+    "Mejora Espectral (sobre piezas de diamante)",
+    "1. 9 Lágrimas de Sombra → Compacto",
+    "2. 4 Compactos → Lingote",
+    "3. Ojos Espectrales → Plantilla",
+    "4. Mesa de herrería: Plantilla + pieza + Lingote",
+    "Cada paso, con su imagen, en /recetas."
+   ],
+   "cuando": 1796166444636
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "BOLSA REFORZADA",
+   "texto": [
+    "Más huecos que la de cuero (se hace con ella).",
+    "Ya se puede fabricar en la mesa de trabajo."
+   ],
+   "cuando": 1796166331197
+  },
   {
    "color": "verde",
    "nombre": "Verde",
