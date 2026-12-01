@@ -1,5 +1,5 @@
 {
- "actualizado": 1796162474117,
+ "actualizado": 1796163077858,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -115,6 +115,30 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Ha caído en X 2716 · Z 3057",
+   "texto": [
+    "Un cargamento ha caído en X 2716 · Y 64 · Z 3057.",
+    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
+   ],
+   "cuando": 1796162769986
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Ha caído en X 4154 · Z 3394",
+   "texto": [
+    "Un cargamento ha caído en X 4154 · Y 85 · Z 3394.",
+    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
+   ],
+   "cuando": 1796162719244
+  },
   {
    "color": "verde",
    "nombre": "Verde",
