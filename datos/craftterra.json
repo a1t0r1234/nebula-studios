@@ -1,5 +1,5 @@
 {
- "actualizado": 1796166679324,
+ "actualizado": 1796167279727,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -205,6 +205,17 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Me encanta hacer esto",
+   "texto": [
+    "jijiji"
+   ],
+   "cuando": 1796166982833
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
