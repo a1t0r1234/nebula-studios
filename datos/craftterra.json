@@ -1,5 +1,5 @@
 {
- "actualizado": 1796170874093,
+ "actualizado": 1796173274350,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -205,6 +205,17 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Buenas noches",
+   "texto": [
+    "jijiji"
+   ],
+   "cuando": 1796173185882
+  },
   {
    "color": "morada",
    "nombre": "Morada",
@@ -671,17 +682,6 @@
     "Cuida a los que tengas: no vendrán más."
    ],
    "cuando": 1795802024143
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "BIENVENIDOS A CRAFTTERRA",
-   "texto": [
-    "Nos hemos estrellado en una isla desconocida en busqueda de respuestas, ahora tenemos que vivir con las consecuencias, las barreras no nos dejaran salir de esta isla"
-   ],
-   "cuando": 1795801724454
   }
  ]
 }
