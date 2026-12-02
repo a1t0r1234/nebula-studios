@@ -1,5 +1,5 @@
 {
- "actualizado": 1796173274350,
+ "actualizado": 1796235073440,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -205,6 +205,32 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "FILO ANCESTRAL",
+   "texto": [
+    "Filo ancestral (Forja Ancestral)",
+    "Con: 8 Esencia maldita, 4 Diamante, 1 Bloque de oro.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796234529401
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "PICO DEVORARROCAS",
+   "texto": [
+    "Pico Devorarrocas (Forja Ancestral)",
+    "Con: 1 Pico de diamante, 1 Filo ancestral, 16 Esencia maldita, 32 Obsidiana.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796234500733
+  },
   {
    "color": "roja",
    "nombre": "Roja",
@@ -658,30 +684,6 @@
     "Los peces globo hacen el doble de daño."
    ],
    "cuando": 1795804527743
-  },
-  {
-   "color": "amarilla",
-   "nombre": "Amarilla",
-   "categoria": "NUEVAS CRIATURAS",
-   "hex": "#fadc3c",
-   "titulo": "LOS MALDITOS DE LA ISLA",
-   "texto": [
-    "El Espectro maldito (hambre y debilidad), el Arquero espectral",
-    "y la Tejedora de sombras (veneno) ya rondan la isla."
-   ],
-   "cuando": 1795803225492
-  },
-  {
-   "color": "naranja",
-   "nombre": "Naranja",
-   "categoria": "CAMBIOS DE DIFICULTAD",
-   "hex": "#ff8c1e",
-   "titulo": "SIN ALDEANOS",
-   "texto": [
-    "Los aldeanos ya no aparecen por sí solos.",
-    "Cuida a los que tengas: no vendrán más."
-   ],
-   "cuando": 1795802024143
   }
  ]
 }
