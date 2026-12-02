@@ -1,5 +1,5 @@
 {
- "actualizado": 1796169078703,
+ "actualizado": 1796170874093,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -205,6 +205,17 @@
   "sin_descubrir": 28
  },
  "ruletas": [
+  {
+   "color": "morada",
+   "nombre": "Morada",
+   "categoria": "NUEVAS DIMENSIONES",
+   "hex": "#aa5aff",
+   "titulo": "Señor de las Sombras",
+   "texto": [
+    "Matenlo por recompensas!"
+   ],
+   "cuando": 1796170741983
+  },
   {
    "color": "verde",
    "nombre": "Verde",
