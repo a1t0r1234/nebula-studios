@@ -1,5 +1,5 @@
 {
- "actualizado": 1796340077570,
+ "actualizado": 1796340677685,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -213,6 +213,29 @@
   "sin_descubrir": 27
  },
  "ruletas": [
+  {
+   "color": "morada",
+   "nombre": "Morada",
+   "categoria": "NUEVAS DIMENSIONES",
+   "hex": "#aa5aff",
+   "titulo": "ORDA DE SEÑOR DE LAS SOMBRAS",
+   "texto": [
+    "ORDA 4",
+    ":"
+   ],
+   "cuando": 1796340487146
+  },
+  {
+   "color": "morada",
+   "nombre": "Morada",
+   "categoria": "NUEVAS DIMENSIONES",
+   "hex": "#aa5aff",
+   "titulo": "ORDA DE SEÑOR DE LAS SOMBRAS",
+   "texto": [
+    "ORDA 3:"
+   ],
+   "cuando": 1796340215125
+  },
   {
    "color": "naranja",
    "nombre": "Naranja",
@@ -675,29 +698,6 @@
     "justo al lado. No rompe bloques al explotar, pero hace daño."
    ],
    "cuando": 1795984217279
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "COFRE REFORZADO",
-   "texto": [
-    "Un cofre con dueño, aliados y contraseña.",
-    "Ya se puede fabricar en la mesa de trabajo."
-   ],
-   "cuando": 1795982979034
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Hola",
-   "texto": [
-    "Bienvenido al server"
-   ],
-   "cuando": 1795961557040
   }
  ]
 }
