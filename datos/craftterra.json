@@ -1,5 +1,5 @@
 {
- "actualizado": 1796340677685,
+ "actualizado": 1796341874276,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -213,6 +213,93 @@
   "sin_descubrir": 27
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "LINTERNA",
+   "texto": [
+    "Ilumina donde miras. Funciona con batería.",
+    "Ya se puede fabricar en la mesa de trabajo."
+   ],
+   "cuando": 1796341753323
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "BATERÍA",
+   "texto": [
+    "Da energía a la linterna (y se puede recargar).",
+    "Ya se puede fabricar en la mesa de trabajo."
+   ],
+   "cuando": 1796341723523
+  },
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "SLENDERMAN",
+   "texto": [
+    "De noche, en los bosques, si vas solo... no lo mires.",
+    "Solo una linterna lo ahuyenta."
+   ],
+   "cuando": 1796341709463
+  },
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "TEJEDORA DE SOMBRAS",
+   "texto": [
+    "Su golpe envenena y te atrapa en telarañas.",
+    "Ronda la isla."
+   ],
+   "cuando": 1796341660264
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "PICO DEVORARROCAS",
+   "texto": [
+    "Pico Devorarrocas (Forja Ancestral)",
+    "Con: 1 Pico de diamante, 1 Filo ancestral, 16 Esencia maldita, 32 Obsidiana.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796341576708
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "FILO ANCESTRAL",
+   "texto": [
+    "Filo ancestral (Forja Ancestral)",
+    "Con: 8 Esencia maldita, 4 Diamante, 1 Bloque de oro.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796341546963
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "CAÑA DEL DRAGÓN",
+   "texto": [
+    "Caña del Dragón (Forja Dracónica)",
+    "Con: 1 Caña de pescar, 2 Escama de dragón, 8 Crema de magma.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796341526510
+  },
   {
    "color": "morada",
    "nombre": "Morada",
@@ -609,95 +696,6 @@
     "La receta, con sus cantidades, en /recetas."
    ],
    "cuando": 1796078803879
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "Señor De Las Sombras",
-   "texto": [
-    "Se ha encontrado un Altar Extraño en: 2737 88 2696"
-   ],
-   "cuando": 1796077965549
-  },
-  {
-   "color": "azul",
-   "nombre": "Azul",
-   "categoria": "NUEVAS ESTRUCTURAS",
-   "hex": "#3c6eff",
-   "titulo": "MAZMORRA",
-   "texto": [
-    "Se ha abierto la Torre del Hechicero.",
-    "Ocho plantas de magia prohibida flotando sobre el vacío.",
-    "En lo más alto espera el Grimorio del Hechicero.",
-    "Hay una entrada en cada zona (mira la barra de arriba).",
-    "Al entrar el primero, quedan 30 minutos; luego se cierra y os echa."
-   ],
-   "cuando": 1796071926497
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "PICO DEL MINERO INCANSABLE",
-   "texto": [
-    "Pico del Minero Incansable (Forja Ancestral)",
-    "Con: 1 Pico de diamante, 8 Esencia maldita, 4 Bloque de redstone.",
-    "La receta, con sus cantidades, en /recetas."
-   ],
-   "cuando": 1796068767986
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "El pueblo principal ha sido desbloqueado",
-   "texto": [
-    "Podeis encontrarlo en 2548 76 2714, id y podreis encontrar a pueblerinos con misiones especiales y tradeos especiales de los propios ciudadanos"
-   ],
-   "cuando": 1796068043582
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "LAS BARRERAS SE ABREN",
-   "texto": [
-    "Ahora ya podreis visitaros y crearos vuestros propios clanes con gente de otras zonas..."
-   ],
-   "cuando": 1796066679431
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "GANZÚA",
-   "texto": [
-    "Ganzúa (mesa de crafteo)",
-    "Gancho de cuerda, 4 bloques de hierro, oro, chatarra de netherita y esencia maldita.",
-    "Clic derecho a un cofre reforzado ajeno: minijuego para forzarlo sin contraseña.",
-    "Si fallas, se rompe.",
-    "La receta, en /recetas."
-   ],
-   "cuando": 1795989955906
-  },
-  {
-   "color": "amarilla",
-   "nombre": "Amarilla",
-   "categoria": "NUEVAS CRIATURAS",
-   "hex": "#fadc3c",
-   "titulo": "CREEPER DE PASTO",
-   "texto": [
-    "Creeper de Pasto · ya aparece por la isla.",
-    "Se esconde en la hierba: al romper hierba alta puede salirte uno",
-    "justo al lado. No rompe bloques al explotar, pero hace daño."
-   ],
-   "cuando": 1795984217279
   }
  ]
 }
