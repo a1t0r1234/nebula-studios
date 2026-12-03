@@ -1,5 +1,5 @@
 {
- "actualizado": 1796336477738,
+ "actualizado": 1796338877678,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -213,6 +213,17 @@
   "sin_descubrir": 27
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "La tienda se ha actualizado!",
+   "texto": [
+    "Haced /tienda para ver las nuevas ofertas!"
+   ],
+   "cuando": 1796338792514
+  },
   {
    "color": "azul",
    "nombre": "Azul",
@@ -686,17 +697,6 @@
    "titulo": "Hola",
    "texto": [],
    "cuando": 1795879105775
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Pero la queria tanto",
-   "texto": [
-    "Que 1 min con ella, era 1h para mi"
-   ],
-   "cuando": 1795822981181
   }
  ]
 }
