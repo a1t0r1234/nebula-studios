@@ -1,5 +1,5 @@
 {
- "actualizado": 1796338877678,
+ "actualizado": 1796339477668,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -213,6 +213,28 @@
   "sin_descubrir": 27
  },
  "ruletas": [
+  {
+   "color": "morada",
+   "nombre": "Morada",
+   "categoria": "NUEVAS DIMENSIONES",
+   "hex": "#aa5aff",
+   "titulo": "ORDA DE SEÑOR DE LAS SOMBRAS",
+   "texto": [
+    "ORDA 2:"
+   ],
+   "cuando": 1796339336910
+  },
+  {
+   "color": "morada",
+   "nombre": "Morada",
+   "categoria": "NUEVAS DIMENSIONES",
+   "hex": "#aa5aff",
+   "titulo": "ORDA DE SEÑOR DE LAS SOMBRAS",
+   "texto": [
+    "ORDA 1:"
+   ],
+   "cuando": 1796339113015
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -676,27 +698,6 @@
     "Ya se puede fabricar en la mesa de trabajo."
    ],
    "cuando": 1795887663697
-  },
-  {
-   "color": "naranja",
-   "nombre": "Naranja",
-   "categoria": "CAMBIOS DE DIFICULTAD",
-   "hex": "#ff8c1e",
-   "titulo": "CREEPERS ELÉCTRICOS",
-   "texto": [
-    "Todos los creepers nacen electrificados.",
-    "Sus explosiones son el doble de fuertes."
-   ],
-   "cuando": 1795885407539
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Hola",
-   "texto": [],
-   "cuando": 1795879105775
   }
  ]
 }
