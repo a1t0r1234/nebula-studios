@@ -1,5 +1,5 @@
 {
- "actualizado": 1796235073440,
+ "actualizado": 1796334074531,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -178,6 +178,14 @@
  "bestiario": {
   "descubiertas": [
    {
+    "id": "zombie_lenador",
+    "nombre": "Zombi leñador",
+    "color": "#ff5555",
+    "zona": "Lenador",
+    "vida": 30,
+    "dano": 1
+   },
+   {
     "id": "espectro_maldito",
     "nombre": "Espectro Maldito",
     "color": "#b98cff",
@@ -202,9 +210,45 @@
     "dano": 3
    }
   ],
-  "sin_descubrir": 28
+  "sin_descubrir": 27
  },
  "ruletas": [
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "ZOMBIS CAPITANES",
+   "texto": [
+    "Hay un 20 % de que un zombi sea Capitán:",
+    "tiene el triple de vida y, al golpearlo,",
+    "puede llamar a otro zombi a su lado."
+   ],
+   "cuando": 1796334049556
+  },
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "ZOMBI LEÑADOR",
+   "texto": [
+    "Lleva un hacha afilada y rompe tu escudo si bloqueas.",
+    "Aparece en bosques y taigas."
+   ],
+   "cuando": 1796333710762
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Tienda Actualizada!",
+   "texto": [
+    "Haced /tienda para ver las nuevas ofertas!"
+   ],
+   "cuando": 1796333669104
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
@@ -650,40 +694,6 @@
     "Después, durante 2:00, quien esté por debajo sufrirá."
    ],
    "cuando": 1795814950345
-  },
-  {
-   "color": "naranja",
-   "nombre": "Naranja",
-   "categoria": "CAMBIOS DE DIFICULTAD",
-   "hex": "#ff8c1e",
-   "titulo": "EL GUARDIÁN DESPIERTA",
-   "texto": [
-    "Mientras haya alguien en la Oscuridad Profunda, cada 30 minutos",
-    "hay un 15 % de que un Warden salga cerca."
-   ],
-   "cuando": 1795806216440
-  },
-  {
-   "color": "naranja",
-   "nombre": "Naranja",
-   "categoria": "CAMBIOS DE DIFICULTAD",
-   "hex": "#ff8c1e",
-   "titulo": "COSECHAS POBRES",
-   "texto": [
-    "Cada cultivo tiene un 50 % de no soltar nada al recogerlo."
-   ],
-   "cuando": 1795806149590
-  },
-  {
-   "color": "naranja",
-   "nombre": "Naranja",
-   "categoria": "CAMBIOS DE DIFICULTAD",
-   "hex": "#ff8c1e",
-   "titulo": "PECES VENENOSOS",
-   "texto": [
-    "Los peces globo hacen el doble de daño."
-   ],
-   "cuando": 1795804527743
   }
  ]
 }
