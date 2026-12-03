@@ -1,5 +1,5 @@
 {
- "actualizado": 1796339477668,
+ "actualizado": 1796340077570,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -213,6 +213,18 @@
   "sin_descubrir": 27
  },
  "ruletas": [
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "ZOMBIS ARMADOS I",
+   "texto": [
+    "Los zombis llevan espada de hierro Filo I",
+    "y una pieza de armadura de hierro."
+   ],
+   "cuando": 1796339630064
+  },
   {
    "color": "morada",
    "nombre": "Morada",
@@ -686,18 +698,6 @@
     "Bienvenido al server"
    ],
    "cuando": 1795961557040
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "BOLSA DE CUERO",
-   "texto": [
-    "La primera bolsa de almacenamiento.",
-    "Ya se puede fabricar en la mesa de trabajo."
-   ],
-   "cuando": 1795887663697
   }
  ]
 }
