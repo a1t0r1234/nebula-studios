@@ -1,5 +1,5 @@
 {
- "actualizado": 1796334074531,
+ "actualizado": 1796334674235,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -213,6 +213,18 @@
   "sin_descubrir": 27
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Ha caído en X 3412 · Z 2384",
+   "texto": [
+    "Un cargamento ha caído en X 3412 · Y 69 · Z 2384.",
+    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
+   ],
+   "cuando": 1796334463605
+  },
   {
    "color": "naranja",
    "nombre": "Naranja",
@@ -681,19 +693,6 @@
     "Jajajaja bait lol"
    ],
    "cuando": 1795820594180
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Subid por encima de Y 250",
-   "texto": [
-    "El Rey Oscuro alza su mano sobre la isla...",
-    "Tenéis 5:00 para subir por encima de Y 250.",
-    "Después, durante 2:00, quien esté por debajo sufrirá."
-   ],
-   "cuando": 1795814950345
   }
  ]
 }
