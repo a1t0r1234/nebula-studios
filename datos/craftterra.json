@@ -1,5 +1,5 @@
 {
- "actualizado": 1796400077682,
+ "actualizado": 1796403677901,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -221,6 +221,31 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Tienda actualizada",
+   "texto": [
+    "Ahora la tienda compra:",
+    "- Esencia Maldita: 5 Terras",
+    "- Lagrimas Espectrales: 100",
+    "- Ojos espectrales: 500"
+   ],
+   "cuando": 1796403446434
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Tienda actualizada",
+   "texto": [
+    "Haced /tienda"
+   ],
+   "cuando": 1796403246526
+  },
   {
    "color": "roja",
    "nombre": "Roja",
@@ -679,29 +704,6 @@
     "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
    ],
    "cuando": 1796162769986
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Ha caído en X 4154 · Z 3394",
-   "texto": [
-    "Un cargamento ha caído en X 4154 · Y 85 · Z 3394.",
-    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
-   ],
-   "cuando": 1796162719244
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "La tienda se ha actualizado",
-   "texto": [
-    "Haced /tienda para ver los nuevos tradeos!"
-   ],
-   "cuando": 1796162379433
   }
  ]
 }
