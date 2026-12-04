@@ -1,5 +1,5 @@
 {
- "actualizado": 1796415673542,
+ "actualizado": 1796417473672,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,73 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Nada os llena",
+   "texto": [
+    "El Rey Oscuro os maldice con su hambre.",
+    "Durante 8:00 tendréis Hambre III",
+    "y la comida apenas os saciará. Guardad provisiones."
+   ],
+   "cuando": 1796417446029
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Vuestras armaduras ya no os protegen",
+   "texto": [
+    "El Rey Oscuro os despoja de vuestras armaduras...",
+    "Durante 10:00 llevaréis cuero (y no os lo podréis quitar).",
+    "Cada 45 segundos saldrán un creeper, un zombi y un esqueleto a vuestro lado. Tienen 1 de vida.",
+    "Al acabar, recuperaréis vuestra armadura."
+   ],
+   "cuando": 1796417426379
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Subid por encima de Y 250",
+   "texto": [
+    "El Rey Oscuro alza su mano sobre la isla...",
+    "Tenéis 5:00 para subir por encima de Y 250.",
+    "Después, durante 2:00, quien esté por debajo sufrirá."
+   ],
+   "cuando": 1796417400423
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Vuestras armaduras ya no os protegen",
+   "texto": [
+    "El Rey Oscuro os despoja de vuestras armaduras...",
+    "Durante 10:00 llevaréis cuero (y no os lo podréis quitar).",
+    "Cada 45 segundos saldrán un creeper, un zombi y un esqueleto a vuestro lado. Tienen 1 de vida.",
+    "Al acabar, recuperaréis vuestra armadura."
+   ],
+   "cuando": 1796417204427
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Subid por encima de Y 250",
+   "texto": [
+    "El Rey Oscuro alza su mano sobre la isla...",
+    "Tenéis 5:00 para subir por encima de Y 250.",
+    "Después, durante 2:00, quien esté por debajo sufrirá."
+   ],
+   "cuando": 1796417150985
+  },
   {
    "color": "azul",
    "nombre": "Azul",
@@ -687,63 +754,6 @@
     "jijiji"
    ],
    "cuando": 1796173185882
-  },
-  {
-   "color": "morada",
-   "nombre": "Morada",
-   "categoria": "NUEVAS DIMENSIONES",
-   "hex": "#aa5aff",
-   "titulo": "Señor de las Sombras",
-   "texto": [
-    "Matenlo por recompensas!"
-   ],
-   "cuando": 1796170741983
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Ha caído en X 2716 · Z 3057",
-   "texto": [
-    "Un cargamento ha caído en X 2716 · Y 64 · Z 3057.",
-    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
-   ],
-   "cuando": 1796168522540
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Hay nuevas cosas en la tienda",
-   "texto": [
-    "Haz /tienda para ver lo nuevo"
-   ],
-   "cuando": 1796168081233
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Ha caído en X 2716 · Z 3057",
-   "texto": [
-    "Un cargamento ha caído en X 2716 · Y 64 · Z 3057.",
-    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
-   ],
-   "cuando": 1796167666435
-  },
-  {
-   "color": "morada",
-   "nombre": "Morada",
-   "categoria": "NUEVAS DIMENSIONES",
-   "hex": "#aa5aff",
-   "titulo": "Primera Ruleta Morada",
-   "texto": [
-    "Esta ruleta sirve para anuncios importantes del server ;)"
-   ],
-   "cuando": 1796167622784
   }
  ]
 }
