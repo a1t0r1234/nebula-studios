@@ -1,5 +1,5 @@
 {
- "actualizado": 1796341874276,
+ "actualizado": 1796343674297,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -178,6 +178,14 @@
  "bestiario": {
   "descubiertas": [
    {
+    "id": "zombie_helado",
+    "nombre": "Zombi helado",
+    "color": "#55ffff",
+    "zona": "Helado",
+    "vida": 24,
+    "dano": 3
+   },
+   {
     "id": "zombie_lenador",
     "nombre": "Zombi leñador",
     "color": "#ff5555",
@@ -210,9 +218,44 @@
     "dano": 3
    }
   ],
-  "sin_descubrir": 27
+  "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "AUTÓMATAS DEL REY",
+   "texto": [
+    "Patrullas de robots del Rey Oscuro. El Rey los irá mejorando.",
+    "Golpéales en el núcleo de la espalda."
+   ],
+   "cuando": 1796343404077
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Ya estoy harto de vosotros...",
+   "texto": [
+    "Estais haciendoos demasiado fuertes para mi gusto, tendre que mandar a mis subditos..."
+   ],
+   "cuando": 1796343335378
+  },
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "ZOMBI HELADO",
+   "texto": [
+    "Su golpe te da Lentitud.",
+    "Aparece en los biomas nevados."
+   ],
+   "cuando": 1796343205479
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
@@ -657,45 +700,6 @@
     "Al acabar, recuperaréis vuestra armadura."
    ],
    "cuando": 1796079589630
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Bajad a Y -1 o más abajo",
-   "texto": [
-    "El Rey Oscuro hunde su mano en la tierra...",
-    "Tenéis 5:00 para bajar a Y -1 o más abajo.",
-    "Después, durante 2:00, quien siga arriba sufrirá."
-   ],
-   "cuando": 1796079226034
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Subid por encima de Y 250",
-   "texto": [
-    "El Rey Oscuro alza su mano sobre la isla...",
-    "Tenéis 5:00 para subir por encima de Y 250.",
-    "Después, durante 2:00, quien esté por debajo sufrirá."
-   ],
-   "cuando": 1796079027039
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "CAÑA DEL TESORO",
-   "texto": [
-    "Caña del Tesoro (Forja Ancestral)",
-    "Con: 1 Caña de pescar, 8 Esencia maldita, 4 Concha de nautilo.",
-    "La receta, con sus cantidades, en /recetas."
-   ],
-   "cuando": 1796078803879
   }
  ]
 }
