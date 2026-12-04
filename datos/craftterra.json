@@ -1,5 +1,5 @@
 {
- "actualizado": 1796417473672,
+ "actualizado": 1796418073547,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,70 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Vuestras armaduras ya no os protegen",
+   "texto": [
+    "El Rey Oscuro os despoja de vuestras armaduras...",
+    "Durante 10:00 llevaréis cuero (y no os lo podréis quitar).",
+    "Cada 45 segundos saldrán un creeper, un zombi y un esqueleto a vuestro lado. Tienen 1 de vida.",
+    "Al acabar, recuperaréis vuestra armadura."
+   ],
+   "cuando": 1796417875122
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Nadie seguirá donde está",
+   "texto": [
+    "El Rey Oscuro mueve sus piezas...",
+    "En 1:00 todos cambiaréis de sitio con otro jugador."
+   ],
+   "cuando": 1796417855475
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Bajad a Y -1 o más abajo",
+   "texto": [
+    "El Rey Oscuro hunde su mano en la tierra...",
+    "Tenéis 5:00 para bajar a Y -1 o más abajo.",
+    "Después, durante 2:00, quien siga arriba sufrirá."
+   ],
+   "cuando": 1796417686328
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "El cielo se rompe",
+   "texto": [
+    "El Rey Oscuro abre el cielo sobre la isla...",
+    "Durante 5:00 caerán meteoritos junto a cada jugador.",
+    "Antes de cada impacto, el suelo arde: tienes 2 segundos para apartarte."
+   ],
+   "cuando": 1796417622628
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Nadie seguirá donde está",
+   "texto": [
+    "El Rey Oscuro mueve sus piezas...",
+    "En 1:00 todos cambiaréis de sitio con otro jugador."
+   ],
+   "cuando": 1796417519422
+  },
   {
    "color": "roja",
    "nombre": "Roja",
@@ -694,66 +758,6 @@
     "puede llamar a otro zombi a su lado."
    ],
    "cuando": 1796334049556
-  },
-  {
-   "color": "amarilla",
-   "nombre": "Amarilla",
-   "categoria": "NUEVAS CRIATURAS",
-   "hex": "#fadc3c",
-   "titulo": "ZOMBI LEÑADOR",
-   "texto": [
-    "Lleva un hacha afilada y rompe tu escudo si bloqueas.",
-    "Aparece en bosques y taigas."
-   ],
-   "cuando": 1796333710762
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Tienda Actualizada!",
-   "texto": [
-    "Haced /tienda para ver las nuevas ofertas!"
-   ],
-   "cuando": 1796333669104
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "FILO ANCESTRAL",
-   "texto": [
-    "Filo ancestral (Forja Ancestral)",
-    "Con: 8 Esencia maldita, 4 Diamante, 1 Bloque de oro.",
-    "La receta, con sus cantidades, en /recetas."
-   ],
-   "cuando": 1796234529401
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "PICO DEVORARROCAS",
-   "texto": [
-    "Pico Devorarrocas (Forja Ancestral)",
-    "Con: 1 Pico de diamante, 1 Filo ancestral, 16 Esencia maldita, 32 Obsidiana.",
-    "La receta, con sus cantidades, en /recetas."
-   ],
-   "cuando": 1796234500733
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Buenas noches",
-   "texto": [
-    "jijiji"
-   ],
-   "cuando": 1796173185882
   }
  ]
 }
