@@ -1,5 +1,5 @@
 {
- "actualizado": 1796409680932,
+ "actualizado": 1796415073631,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,32 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "PHANTOM EXPLOSIVO",
+   "texto": [
+    "Si llevas 5 días sin dormir, de noche puede venir a por ti y",
+    "explotar a tu lado. Duerme."
+   ],
+   "cuando": 1796414678071
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "GAFAS DE VISIÓN NOCTURNA",
+   "texto": [
+    "Gafas de visión nocturna (mesa de crafteo)",
+    "Cuero, cristal tintado, zanahoria dorada, membranas de phantom y esencia maldita.",
+    "Puestas en la cabeza: Visión nocturna mientras las lleves.",
+    "La receta, en /recetas."
+   ],
+   "cuando": 1796414571377
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
@@ -714,34 +740,6 @@
     "jijiji"
    ],
    "cuando": 1796166982833
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "MEJORA ESPECTRAL",
-   "texto": [
-    "Mejora Espectral (sobre piezas de diamante)",
-    "1. 9 Lágrimas de Sombra → Compacto",
-    "2. 4 Compactos → Lingote",
-    "3. Ojos Espectrales → Plantilla",
-    "4. Mesa de herrería: Plantilla + pieza + Lingote",
-    "Cada paso, con su imagen, en /recetas."
-   ],
-   "cuando": 1796166444636
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "BOLSA REFORZADA",
-   "texto": [
-    "Más huecos que la de cuero (se hace con ella).",
-    "Ya se puede fabricar en la mesa de trabajo."
-   ],
-   "cuando": 1796166331197
   }
  ]
 }
