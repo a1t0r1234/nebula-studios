@@ -1,5 +1,5 @@
 {
- "actualizado": 1796403677901,
+ "actualizado": 1796409680932,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -173,6 +173,42 @@
    "descripcion": [
     "Mejora las piezas de diamante en 4 pasos."
    ]
+  },
+  {
+   "ingredientes": [
+    {
+     "cantidad": 2,
+     "nombre": "Ojo Espectral"
+    },
+    {
+     "cantidad": 1,
+     "nombre": "Perla de ender"
+    },
+    {
+     "cantidad": 2,
+     "nombre": "Bloque de diamante"
+    },
+    {
+     "cantidad": 1,
+     "nombre": "Lingote Espectral"
+    },
+    {
+     "cantidad": 2,
+     "nombre": "Esencia maldita"
+    },
+    {
+     "cantidad": 1,
+     "nombre": "Bloque de redstone"
+    }
+   ],
+   "imagen": "mando_viaje.png",
+   "id": "mando_viaje",
+   "nombre": "Mando viaje",
+   "descripcion": [
+    "Elige un destino, paga 1.000 Terras y cruza el portal.",
+    "Además puedes guardar 2 sitios propios.",
+    "La receta, en /recetas."
+   ]
   }
  ],
  "bestiario": {
@@ -221,6 +257,20 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "MANDO DE VIAJE",
+   "texto": [
+    "Mando de viaje (mesa de crafteo)",
+    "Elige un destino, paga 1.000 Terras y cruza el portal.",
+    "Además puedes guardar 2 sitios propios.",
+    "La receta, en /recetas."
+   ],
+   "cuando": 1796409616865
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -692,18 +742,6 @@
     "Ya se puede fabricar en la mesa de trabajo."
    ],
    "cuando": 1796166331197
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Ha caído en X 2716 · Z 3057",
-   "texto": [
-    "Un cargamento ha caído en X 2716 · Y 64 · Z 3057.",
-    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
-   ],
-   "cuando": 1796162769986
   }
  ]
 }
