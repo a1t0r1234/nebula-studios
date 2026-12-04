@@ -1,5 +1,5 @@
 {
- "actualizado": 1796398874050,
+ "actualizado": 1796400077682,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -221,6 +221,42 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "ME HABEIS ARTADO YA",
+   "texto": [
+    "No se como seguis queriendo seguir, asi que como sois tan molestos, os voy a hacer mataros entre vosotros... JAJAJAJA",
+    "Nos vemos este domingo"
+   ],
+   "cuando": 1796400017501
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Ha caído en X 3984 · Z 4070",
+   "texto": [
+    "Un cargamento ha caído en X 3984 · Y 312 · Z 4070.",
+    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
+   ],
+   "cuando": 1796399575103
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Ha caído en X 3984 · Z 4070",
+   "texto": [
+    "Un cargamento ha caído en X 3984 · Y 320 · Z 4070.",
+    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
+   ],
+   "cuando": 1796399489754
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -666,39 +702,6 @@
     "Haced /tienda para ver los nuevos tradeos!"
    ],
    "cuando": 1796162379433
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "La tienda se ha actualizado",
-   "texto": [
-    "Haced /tienda para ver los nuevos tradeos!"
-   ],
-   "cuando": 1796161428790
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "La tienda se ha actualizado",
-   "texto": [
-    "Haced /tienda para ver los nuevos tradeos!"
-   ],
-   "cuando": 1796160444990
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Jajaja bait",
-   "texto": [
-    "ADIVINEN QUIEN HA VUELTO, HA VUELTO OTRA VEZ :D"
-   ],
-   "cuando": 1796154951454
   }
  ]
 }
