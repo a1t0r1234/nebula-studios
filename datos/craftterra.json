@@ -1,5 +1,5 @@
 {
- "actualizado": 1796511074163,
+ "actualizado": 1796511674191,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,30 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Nada os llena",
+   "texto": [
+    "El Rey Oscuro os maldice con su hambre.",
+    "Durante 8:00 tendréis Hambre III",
+    "y la comida apenas os saciará. Guardad provisiones."
+   ],
+   "cuando": 1796511382607
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Bendicion",
+   "texto": [
+    "Se otorga fuerza 1 a todos los jugadores"
+   ],
+   "cuando": 1796511128701
+  },
   {
    "color": "naranja",
    "nombre": "Naranja",
@@ -724,32 +748,6 @@
     "Ronda la isla."
    ],
    "cuando": 1796341660264
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "PICO DEVORARROCAS",
-   "texto": [
-    "Pico Devorarrocas (Forja Ancestral)",
-    "Con: 1 Pico de diamante, 1 Filo ancestral, 16 Esencia maldita, 32 Obsidiana.",
-    "La receta, con sus cantidades, en /recetas."
-   ],
-   "cuando": 1796341576708
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "FILO ANCESTRAL",
-   "texto": [
-    "Filo ancestral (Forja Ancestral)",
-    "Con: 8 Esencia maldita, 4 Diamante, 1 Bloque de oro.",
-    "La receta, con sus cantidades, en /recetas."
-   ],
-   "cuando": 1796341546963
   }
  ]
 }
