@@ -1,5 +1,5 @@
 {
- "actualizado": 1796510474139,
+ "actualizado": 1796511074163,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,39 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "LLAMAS ETERNAS",
+   "texto": [
+    "Cuando ardes, el fuego dura 1 minuto más."
+   ],
+   "cuando": 1796510995650
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "BENDICIÓN",
+   "texto": [
+    "Todos: Regeneración I, Prisa II y Suerte durante 10 minutos."
+   ],
+   "cuando": 1796510532087
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Seguid Luchando",
+   "texto": [
+    "No le escucheis, seguid luchando y derrotad a su subdito, necesitamos respuestas de como salir de esta isla"
+   ],
+   "cuando": 1796510506782
+  },
   {
    "color": "roja",
    "nombre": "Roja",
@@ -717,42 +750,6 @@
     "La receta, con sus cantidades, en /recetas."
    ],
    "cuando": 1796341546963
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "CAÑA DEL DRAGÓN",
-   "texto": [
-    "Caña del Dragón (Forja Dracónica)",
-    "Con: 1 Caña de pescar, 2 Escama de dragón, 8 Crema de magma.",
-    "La receta, con sus cantidades, en /recetas."
-   ],
-   "cuando": 1796341526510
-  },
-  {
-   "color": "morada",
-   "nombre": "Morada",
-   "categoria": "NUEVAS DIMENSIONES",
-   "hex": "#aa5aff",
-   "titulo": "ORDA DE SEÑOR DE LAS SOMBRAS",
-   "texto": [
-    "ORDA 4",
-    ":"
-   ],
-   "cuando": 1796340487146
-  },
-  {
-   "color": "morada",
-   "nombre": "Morada",
-   "categoria": "NUEVAS DIMENSIONES",
-   "hex": "#aa5aff",
-   "titulo": "ORDA DE SEÑOR DE LAS SOMBRAS",
-   "texto": [
-    "ORDA 3:"
-   ],
-   "cuando": 1796340215125
   }
  ]
 }
