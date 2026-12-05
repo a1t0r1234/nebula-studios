@@ -1,5 +1,5 @@
 {
- "actualizado": 1796481073708,
+ "actualizado": 1796509874148,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,39 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Entrad dentro del portal",
+   "texto": [
+    "Esta en el pueblo principal"
+   ],
+   "cuando": 1796509733251
+  },
+  {
+   "color": "morada",
+   "nombre": "Morada",
+   "categoria": "NUEVAS DIMENSIONES",
+   "hex": "#aa5aff",
+   "titulo": "Una nueva dimension se ha desbloqueado...",
+   "texto": [
+    "Ahora el Nether esta activo"
+   ],
+   "cuando": 1796509698404
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Ha llegado el momento",
+   "texto": [
+    "Hoy iremos a por el primero de los subditos del Rey Oscuro, hay que recordar cual es nuestro objetivo, buscar la forma de eliminar las barreras que nos retienen en esta isla, necesitamos respuestas, asi que habra que derrotarlo"
+   ],
+   "cuando": 1796509664402
+  },
   {
    "color": "roja",
    "nombre": "Roja",
@@ -719,43 +752,6 @@
     "ORDA 2:"
    ],
    "cuando": 1796339336910
-  },
-  {
-   "color": "morada",
-   "nombre": "Morada",
-   "categoria": "NUEVAS DIMENSIONES",
-   "hex": "#aa5aff",
-   "titulo": "ORDA DE SEÑOR DE LAS SOMBRAS",
-   "texto": [
-    "ORDA 1:"
-   ],
-   "cuando": 1796339113015
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "La tienda se ha actualizado!",
-   "texto": [
-    "Haced /tienda para ver las nuevas ofertas!"
-   ],
-   "cuando": 1796338792514
-  },
-  {
-   "color": "azul",
-   "nombre": "Azul",
-   "categoria": "NUEVAS ESTRUCTURAS",
-   "hex": "#3c6eff",
-   "titulo": "MAZMORRA",
-   "texto": [
-    "Se ha abierto la Torre del Hechicero.",
-    "Ocho plantas de magia prohibida flotando sobre el vacío.",
-    "En lo más alto espera el Grimorio del Hechicero.",
-    "Hay una entrada en cada zona (mira la barra de arriba).",
-    "Al entrar el primero, quedan 30 minutos; luego se cierra y os echa."
-   ],
-   "cuando": 1796335980010
   }
  ]
 }
