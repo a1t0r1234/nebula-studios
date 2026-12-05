@@ -1,5 +1,5 @@
 {
- "actualizado": 1796509874148,
+ "actualizado": 1796510474139,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,30 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Mensaje del Rey Oscuro",
+   "texto": [
+    "Y estos son los que SUPUESTAMENTE me tienen que derrotar? Jajajaja, no me hagais reir, ni si quiera pasareis de mi primer subdito, asi que no me tengo que preocupar, Ignarok os esta esperando"
+   ],
+   "cuando": 1796510472381
+  },
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Nada os llena",
+   "texto": [
+    "El Rey Oscuro os maldice con su hambre.",
+    "Durante 8:00 tendréis Hambre III",
+    "y la comida apenas os saciará. Guardad provisiones."
+   ],
+   "cuando": 1796510358534
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -729,29 +753,6 @@
     "ORDA 3:"
    ],
    "cuando": 1796340215125
-  },
-  {
-   "color": "naranja",
-   "nombre": "Naranja",
-   "categoria": "CAMBIOS DE DIFICULTAD",
-   "hex": "#ff8c1e",
-   "titulo": "ZOMBIS ARMADOS I",
-   "texto": [
-    "Los zombis llevan espada de hierro Filo I",
-    "y una pieza de armadura de hierro."
-   ],
-   "cuando": 1796339630064
-  },
-  {
-   "color": "morada",
-   "nombre": "Morada",
-   "categoria": "NUEVAS DIMENSIONES",
-   "hex": "#aa5aff",
-   "titulo": "ORDA DE SEÑOR DE LAS SOMBRAS",
-   "texto": [
-    "ORDA 2:"
-   ],
-   "cuando": 1796339336910
   }
  ]
 }
