@@ -1,5 +1,5 @@
 {
- "actualizado": 1796418073547,
+ "actualizado": 1796433073905,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,18 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Ha caído en X 3984 · Z 4070",
+   "texto": [
+    "Un cargamento ha caído en X 3984 · Y 312 · Z 4070.",
+    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
+   ],
+   "cuando": 1796432718602
+  },
   {
    "color": "roja",
    "nombre": "Roja",
@@ -745,19 +757,6 @@
     "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
    ],
    "cuando": 1796334463605
-  },
-  {
-   "color": "naranja",
-   "nombre": "Naranja",
-   "categoria": "CAMBIOS DE DIFICULTAD",
-   "hex": "#ff8c1e",
-   "titulo": "ZOMBIS CAPITANES",
-   "texto": [
-    "Hay un 20 % de que un zombi sea Capitán:",
-    "tiene el triple de vida y, al golpearlo,",
-    "puede llamar a otro zombi a su lado."
-   ],
-   "cuando": 1796334049556
   }
  ]
 }
