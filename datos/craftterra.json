@@ -1,5 +1,5 @@
 {
- "actualizado": 1796433073905,
+ "actualizado": 1796481073708,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,17 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Hoy es el dia...",
+   "texto": [
+    "Hoy os enfrentareis a mi primer subdito IGNAROK, no creais que se os hara facil, estad preparados, lo necesitareis para esta noche...."
+   ],
+   "cuando": 1796480915859
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -745,18 +756,6 @@
     "Al entrar el primero, quedan 30 minutos; luego se cierra y os echa."
    ],
    "cuando": 1796335980010
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Ha caído en X 3412 · Z 2384",
-   "texto": [
-    "Un cargamento ha caído en X 3412 · Y 69 · Z 2384.",
-    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
-   ],
-   "cuando": 1796334463605
   }
  ]
 }
