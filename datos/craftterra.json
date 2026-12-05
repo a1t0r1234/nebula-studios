@@ -1,5 +1,5 @@
 {
- "actualizado": 1796511674191,
+ "actualizado": 1796512277354,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,28 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Tienda Actualizada",
+   "texto": [
+    "/tienda"
+   ],
+   "cuando": 1796512184528
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Tienda Actualizada",
+   "texto": [
+    "/tienda"
+   ],
+   "cuando": 1796512128377
+  },
   {
    "color": "roja",
    "nombre": "Roja",
@@ -724,30 +746,6 @@
     "Ya se puede fabricar en la mesa de trabajo."
    ],
    "cuando": 1796341723523
-  },
-  {
-   "color": "amarilla",
-   "nombre": "Amarilla",
-   "categoria": "NUEVAS CRIATURAS",
-   "hex": "#fadc3c",
-   "titulo": "SLENDERMAN",
-   "texto": [
-    "De noche, en los bosques, si vas solo... no lo mires.",
-    "Solo una linterna lo ahuyenta."
-   ],
-   "cuando": 1796341709463
-  },
-  {
-   "color": "amarilla",
-   "nombre": "Amarilla",
-   "categoria": "NUEVAS CRIATURAS",
-   "hex": "#fadc3c",
-   "titulo": "TEJEDORA DE SOMBRAS",
-   "texto": [
-    "Su golpe envenena y te atrapa en telarañas.",
-    "Ronda la isla."
-   ],
-   "cuando": 1796341660264
   }
  ]
 }
