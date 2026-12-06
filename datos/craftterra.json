@@ -1,5 +1,5 @@
 {
- "actualizado": 1796514080356,
+ "actualizado": 1796515274264,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,17 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Bendicion",
+   "texto": [
+    "Se les otorga Fuerza II"
+   ],
+   "cuando": 1796515263827
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -733,18 +744,6 @@
     "Aparece en los biomas nevados."
    ],
    "cuando": 1796343205479
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "LINTERNA",
-   "texto": [
-    "Ilumina donde miras. Funciona con batería.",
-    "Ya se puede fabricar en la mesa de trabajo."
-   ],
-   "cuando": 1796341753323
   }
  ]
 }
