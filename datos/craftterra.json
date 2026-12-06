@@ -1,5 +1,5 @@
 {
- "actualizado": 1796515874264,
+ "actualizado": 1796516477313,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,17 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "BENDICIÓN",
+   "texto": [
+    "Todos: Regeneración I, Prisa II y Suerte durante 10 minutos."
+   ],
+   "cuando": 1796515917536
+  },
   {
    "color": "roja",
    "nombre": "Roja",
@@ -733,18 +744,6 @@
     "Después, durante 2:00, quien siga arriba sufrirá."
    ],
    "cuando": 1796343858054
-  },
-  {
-   "color": "amarilla",
-   "nombre": "Amarilla",
-   "categoria": "NUEVAS CRIATURAS",
-   "hex": "#fadc3c",
-   "titulo": "AUTÓMATAS DEL REY",
-   "texto": [
-    "Patrullas de robots del Rey Oscuro. El Rey los irá mejorando.",
-    "Golpéales en el núcleo de la espalda."
-   ],
-   "cuando": 1796343404077
   }
  ]
 }
