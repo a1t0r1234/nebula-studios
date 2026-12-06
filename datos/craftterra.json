@@ -1,5 +1,5 @@
 {
- "actualizado": 1796516477313,
+ "actualizado": 1796517074261,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,65 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "PISADA DEL DRAGÓN",
+   "texto": [
+    "Pisada del Dragón (Forja Dracónica)",
+    "Con: 4 Escama de dragón, 6 Esencia maldita.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796517066699
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "COLMILLO DE IGNIS",
+   "texto": [
+    "Colmillo de Ignis (Forja Dracónica)",
+    "Con: 1 Filo ancestral, 4 Escama de dragón, 8 Vara de blaze.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796517036749
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "HEMOS ACABADO CON IGNAROK",
+   "texto": [
+    "Felicidades, porfin hemos conseguido mas informacion sobre la isla y... Que es esto?"
+   ],
+   "cuando": 1796517016002
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "MATADLO YA",
+   "texto": [
+    "ESTA A POCA VIDA, ACABAD CON EL"
+   ],
+   "cuando": 1796516951597
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "BENDICIÓN",
+   "texto": [
+    "Todos: Regeneración I, Prisa II y Suerte durante 10 minutos."
+   ],
+   "cuando": 1796516527494
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -683,67 +742,6 @@
     "Haced /tienda"
    ],
    "cuando": 1796403246526
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "ME HABEIS ARTADO YA",
-   "texto": [
-    "No se como seguis queriendo seguir, asi que como sois tan molestos, os voy a hacer mataros entre vosotros... JAJAJAJA",
-    "Nos vemos este domingo"
-   ],
-   "cuando": 1796400017501
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Ha caído en X 3984 · Z 4070",
-   "texto": [
-    "Un cargamento ha caído en X 3984 · Y 312 · Z 4070.",
-    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
-   ],
-   "cuando": 1796399575103
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Ha caído en X 3984 · Z 4070",
-   "texto": [
-    "Un cargamento ha caído en X 3984 · Y 320 · Z 4070.",
-    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
-   ],
-   "cuando": 1796399489754
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Ha caído en X 3984 · Z 4070",
-   "texto": [
-    "Un cargamento ha caído en X 3984 · Y 320 · Z 4070.",
-    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
-   ],
-   "cuando": 1796398682875
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Bajad a Y -1 o más abajo",
-   "texto": [
-    "El Rey Oscuro hunde su mano en la tierra...",
-    "Tenéis 5:00 para bajar a Y -1 o más abajo.",
-    "Después, durante 2:00, quien siga arriba sufrirá."
-   ],
-   "cuando": 1796343858054
   }
  ]
 }
