@@ -1,5 +1,5 @@
 {
- "actualizado": 1796515274264,
+ "actualizado": 1796515874264,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,30 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Nada os llena",
+   "texto": [
+    "El Rey Oscuro os maldice con su hambre.",
+    "Durante 8:00 tendréis Hambre III",
+    "y la comida apenas os saciará. Guardad provisiones."
+   ],
+   "cuando": 1796515457682
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "VAMOS AVENTUREROS",
+   "texto": [
+    "ACABAD CON IGNAROK, Necesitamos respuestas de lo que paso con el avion y como salir de aqui"
+   ],
+   "cuando": 1796515304381
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -721,29 +745,6 @@
     "Golpéales en el núcleo de la espalda."
    ],
    "cuando": 1796343404077
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Ya estoy harto de vosotros...",
-   "texto": [
-    "Estais haciendoos demasiado fuertes para mi gusto, tendre que mandar a mis subditos..."
-   ],
-   "cuando": 1796343335378
-  },
-  {
-   "color": "amarilla",
-   "nombre": "Amarilla",
-   "categoria": "NUEVAS CRIATURAS",
-   "hex": "#fadc3c",
-   "titulo": "ZOMBI HELADO",
-   "texto": [
-    "Su golpe te da Lentitud.",
-    "Aparece en los biomas nevados."
-   ],
-   "cuando": 1796343205479
   }
  ]
 }
