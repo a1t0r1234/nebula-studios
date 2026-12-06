@@ -1,5 +1,5 @@
 {
- "actualizado": 1796517679885,
+ "actualizado": 1796518274391,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,32 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "ESCAMAS ÍGNEAS",
+   "texto": [
+    "Escamas Ígneas (Forja Dracónica)",
+    "Con: 1 Corazón de Fuego, 8 Escama de dragón, 12 Esencia maldita.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796517908702
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "SANGRE DE MAGMA",
+   "texto": [
+    "Sangre de Magma (Forja Dracónica)",
+    "Con: 7 Escama de dragón, 10 Esencia maldita.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796517894156
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -713,34 +739,6 @@
     "explotar a tu lado. Duerme."
    ],
    "cuando": 1796414678071
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "GAFAS DE VISIÓN NOCTURNA",
-   "texto": [
-    "Gafas de visión nocturna (mesa de crafteo)",
-    "Cuero, cristal tintado, zanahoria dorada, membranas de phantom y esencia maldita.",
-    "Puestas en la cabeza: Visión nocturna mientras las lleves.",
-    "La receta, en /recetas."
-   ],
-   "cuando": 1796414571377
-  },
-  {
-   "color": "celeste",
-   "nombre": "Celeste",
-   "categoria": "DESCUBRIMIENTOS",
-   "hex": "#6edcfa",
-   "titulo": "MANDO DE VIAJE",
-   "texto": [
-    "Mando de viaje (mesa de crafteo)",
-    "Elige un destino, paga 1.000 Terras y cruza el portal.",
-    "Además puedes guardar 2 sitios propios.",
-    "La receta, en /recetas."
-   ],
-   "cuando": 1796409616865
   }
  ]
 }
