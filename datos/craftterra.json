@@ -1,5 +1,5 @@
 {
- "actualizado": 1796517074261,
+ "actualizado": 1796517679885,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,30 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Minijefe desbloqueado",
+   "texto": [
+    "El guardian draconico esta disponible"
+   ],
+   "cuando": 1796517283153
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "MIRADA DEL DRAGÓN",
+   "texto": [
+    "Mirada del Dragón (Forja Dracónica)",
+    "Con: 5 Escama de dragón, 8 Esencia maldita.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796517085451
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
@@ -717,31 +741,6 @@
     "La receta, en /recetas."
    ],
    "cuando": 1796409616865
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Tienda actualizada",
-   "texto": [
-    "Ahora la tienda compra:",
-    "- Esencia Maldita: 5 Terras",
-    "- Lagrimas Espectrales: 100",
-    "- Ojos espectrales: 500"
-   ],
-   "cuando": 1796403446434
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Tienda actualizada",
-   "texto": [
-    "Haced /tienda"
-   ],
-   "cuando": 1796403246526
   }
  ]
 }
