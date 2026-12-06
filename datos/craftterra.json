@@ -1,5 +1,5 @@
 {
- "actualizado": 1796518274391,
+ "actualizado": 1796518873386,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -257,6 +257,17 @@
   "sin_descubrir": 26
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Mensaje del Rey Oscuro",
+   "texto": [
+    "Me teneis hartos, como osais matar a IGNAROK, por ello, vais a pagar... Os gusta ir al nether no? Pues haber si os sentís tan seguros al saber que si morís vuestra alma se quedara atrapada en el nether... JAJAJAJA"
+   ],
+   "cuando": 1796518634458
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
@@ -727,18 +738,6 @@
     "Al entrar el primero, quedan 30 minutos; luego se cierra y os echa."
    ],
    "cuando": 1796415229575
-  },
-  {
-   "color": "amarilla",
-   "nombre": "Amarilla",
-   "categoria": "NUEVAS CRIATURAS",
-   "hex": "#fadc3c",
-   "titulo": "PHANTOM EXPLOSIVO",
-   "texto": [
-    "Si llevas 5 días sin dormir, de noche puede venir a por ti y",
-    "explotar a tu lado. Duerme."
-   ],
-   "cuando": 1796414678071
   }
  ]
 }
