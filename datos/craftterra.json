@@ -1,5 +1,5 @@
 {
- "actualizado": 1796682675663,
+ "actualizado": 1796685674220,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -289,6 +289,17 @@
   "sin_descubrir": 22
  },
  "ruletas": [
+  {
+   "color": "morada",
+   "nombre": "Morada",
+   "categoria": "NUEVAS DIMENSIONES",
+   "hex": "#aa5aff",
+   "titulo": "Ahora podeis volver a invocar la raid del evento del sabado",
+   "texto": [
+    "Por un precio, claro, se regeneran los cofres y peleais contra las ordas, pero no spawnea el jefe otra vez, ese ya lo derrotasteis"
+   ],
+   "cuando": 1796685328720
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -746,18 +757,6 @@
     "Al acabar, recuperaréis vuestra armadura."
    ],
    "cuando": 1796417875122
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Nadie seguirá donde está",
-   "texto": [
-    "El Rey Oscuro mueve sus piezas...",
-    "En 1:00 todos cambiaréis de sitio con otro jugador."
-   ],
-   "cuando": 1796417855475
   }
  ]
 }
