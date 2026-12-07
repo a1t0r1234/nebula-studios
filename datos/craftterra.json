@@ -1,5 +1,5 @@
 {
- "actualizado": 1796671273915,
+ "actualizado": 1796673073941,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -289,6 +289,19 @@
   "sin_descubrir": 22
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "COLMILLO DE IGNIS (NIVEL 2)",
+   "texto": [
+    "Colmillo de Ignis (nivel 2) (Forja Dracónica)",
+    "Con: Colmillo de Ignis de nivel 1, 16 Esencia maldita, 2 Escama de dragón, 2 Bloque de diamante.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796672950874
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -747,19 +760,6 @@
     "Después, durante 2:00, quien siga arriba sufrirá."
    ],
    "cuando": 1796417686328
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "El cielo se rompe",
-   "texto": [
-    "El Rey Oscuro abre el cielo sobre la isla...",
-    "Durante 5:00 caerán meteoritos junto a cada jugador.",
-    "Antes de cada impacto, el suelo arde: tienes 2 segundos para apartarte."
-   ],
-   "cuando": 1796417622628
   }
  ]
 }
