@@ -1,5 +1,5 @@
 {
- "actualizado": 1796673073941,
+ "actualizado": 1796682675663,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -289,6 +289,17 @@
   "sin_descubrir": 22
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "La tienda se ha restockeado",
+   "texto": [
+    "Haced /tienda"
+   ],
+   "cuando": 1796682293376
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
@@ -747,19 +758,6 @@
     "En 1:00 todos cambiaréis de sitio con otro jugador."
    ],
    "cuando": 1796417855475
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Bajad a Y -1 o más abajo",
-   "texto": [
-    "El Rey Oscuro hunde su mano en la tierra...",
-    "Tenéis 5:00 para bajar a Y -1 o más abajo.",
-    "Después, durante 2:00, quien siga arriba sufrirá."
-   ],
-   "cuando": 1796417686328
   }
  ]
 }
