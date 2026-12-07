@@ -1,5 +1,5 @@
 {
- "actualizado": 1796670074000,
+ "actualizado": 1796671273915,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -289,6 +289,18 @@
   "sin_descubrir": 22
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Ha caído en X 3984 · Z 4070",
+   "texto": [
+    "Un cargamento ha caído en X 3984 · Y 312 · Z 4070.",
+    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
+   ],
+   "cuando": 1796671043770
+  },
   {
    "color": "roja",
    "nombre": "Roja",
@@ -748,18 +760,6 @@
     "Antes de cada impacto, el suelo arde: tienes 2 segundos para apartarte."
    ],
    "cuando": 1796417622628
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Nadie seguirá donde está",
-   "texto": [
-    "El Rey Oscuro mueve sus piezas...",
-    "En 1:00 todos cambiaréis de sitio con otro jugador."
-   ],
-   "cuando": 1796417519422
   }
  ]
 }
