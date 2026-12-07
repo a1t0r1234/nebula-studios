@@ -1,5 +1,5 @@
 {
- "actualizado": 1796524273547,
+ "actualizado": 1796670074000,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -214,6 +214,14 @@
  "bestiario": {
   "descubiertas": [
    {
+    "id": "creeper_helado",
+    "nombre": "Creeper helado",
+    "color": "#55ffff",
+    "zona": "Creeper helado",
+    "vida": 20,
+    "dano": null
+   },
+   {
     "id": "zombie_helado",
     "nombre": "Zombi helado",
     "color": "#55ffff",
@@ -252,11 +260,94 @@
     "zona": "La isla",
     "vida": 55,
     "dano": 3
+   },
+   {
+    "id": "caballero_calcinado",
+    "nombre": "Caballero Calcinado",
+    "color": "#ff8a26",
+    "zona": "El Nether",
+    "vida": 30,
+    "dano": 5
+   },
+   {
+    "id": "diablillo_ceniza",
+    "nombre": "Diablillo de Ceniza",
+    "color": "#ff8a26",
+    "zona": "El Nether",
+    "vida": 24,
+    "dano": 4
+   },
+   {
+    "id": "bruto_infernal",
+    "nombre": "Bruto Infernal",
+    "color": "#ff8a26",
+    "zona": "El Nether",
+    "vida": 40,
+    "dano": 7
    }
   ],
-  "sin_descubrir": 26
+  "sin_descubrir": 22
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Nether Hardcore",
+   "texto": [
+    "Ahora si te mueres en el nether, tu alma quedara atrapada, la unica forma de revivirte y recuperar tu alma del Rey Oscuro, es utilizando una gema de revivir"
+   ],
+   "cuando": 1796669860508
+  },
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "CABALLERO CALCINADO",
+   "texto": [
+    "Sus golpes te prenden fuego.",
+    "Ocupa el Nether."
+   ],
+   "cuando": 1796669789494
+  },
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "CREEPER HELADO",
+   "texto": [
+    "Dispara un rayo de hielo que te congela 2 s (un escudo lo para).",
+    "Su mecha dura 5 s. Aparece en los biomas nevados."
+   ],
+   "cuando": 1796669725995
+  },
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "DIABLILLO DE CENIZA",
+   "texto": [
+    "Al morir estalla en llamas a su alrededor.",
+    "Ocupa el Nether."
+   ],
+   "cuando": 1796669678643
+  },
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "BRUTO INFERNAL",
+   "texto": [
+    "Hacha de oro y embestidas que te lanzan lejos.",
+    "Ocupa el Nether. Muy duro."
+   ],
+   "cuando": 1796669634099
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
@@ -669,73 +760,6 @@
     "En 1:00 todos cambiaréis de sitio con otro jugador."
    ],
    "cuando": 1796417519422
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Nada os llena",
-   "texto": [
-    "El Rey Oscuro os maldice con su hambre.",
-    "Durante 8:00 tendréis Hambre III",
-    "y la comida apenas os saciará. Guardad provisiones."
-   ],
-   "cuando": 1796417446029
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Vuestras armaduras ya no os protegen",
-   "texto": [
-    "El Rey Oscuro os despoja de vuestras armaduras...",
-    "Durante 10:00 llevaréis cuero (y no os lo podréis quitar).",
-    "Cada 45 segundos saldrán un creeper, un zombi y un esqueleto a vuestro lado. Tienen 1 de vida.",
-    "Al acabar, recuperaréis vuestra armadura."
-   ],
-   "cuando": 1796417426379
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Subid por encima de Y 250",
-   "texto": [
-    "El Rey Oscuro alza su mano sobre la isla...",
-    "Tenéis 5:00 para subir por encima de Y 250.",
-    "Después, durante 2:00, quien esté por debajo sufrirá."
-   ],
-   "cuando": 1796417400423
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Vuestras armaduras ya no os protegen",
-   "texto": [
-    "El Rey Oscuro os despoja de vuestras armaduras...",
-    "Durante 10:00 llevaréis cuero (y no os lo podréis quitar).",
-    "Cada 45 segundos saldrán un creeper, un zombi y un esqueleto a vuestro lado. Tienen 1 de vida.",
-    "Al acabar, recuperaréis vuestra armadura."
-   ],
-   "cuando": 1796417204427
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Subid por encima de Y 250",
-   "texto": [
-    "El Rey Oscuro alza su mano sobre la isla...",
-    "Tenéis 5:00 para subir por encima de Y 250.",
-    "Después, durante 2:00, quien esté por debajo sufrirá."
-   ],
-   "cuando": 1796417150985
   }
  ]
 }
