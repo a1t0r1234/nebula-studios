@@ -1,5 +1,5 @@
 {
- "actualizado": 1796685674220,
+ "actualizado": 1796689877849,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -289,6 +289,21 @@
   "sin_descubrir": 22
  },
  "ruletas": [
+  {
+   "color": "azul",
+   "nombre": "Azul",
+   "categoria": "NUEVAS ESTRUCTURAS",
+   "hex": "#3c6eff",
+   "titulo": "MAZMORRA",
+   "texto": [
+    "Se ha abierto la Torre del Hechicero.",
+    "Ocho plantas de magia prohibida flotando sobre el vacío.",
+    "En lo más alto espera el Grimorio del Hechicero.",
+    "Hay una entrada en cada zona (mira la barra de arriba).",
+    "Al entrar el primero, quedan 30 minutos; luego se cierra y os echa."
+   ],
+   "cuando": 1796689726258
+  },
   {
    "color": "morada",
    "nombre": "Morada",
@@ -743,20 +758,6 @@
     "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
    ],
    "cuando": 1796432718602
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Vuestras armaduras ya no os protegen",
-   "texto": [
-    "El Rey Oscuro os despoja de vuestras armaduras...",
-    "Durante 10:00 llevaréis cuero (y no os lo podréis quitar).",
-    "Cada 45 segundos saldrán un creeper, un zombi y un esqueleto a vuestro lado. Tienen 1 de vida.",
-    "Al acabar, recuperaréis vuestra armadura."
-   ],
-   "cuando": 1796417875122
   }
  ]
 }
