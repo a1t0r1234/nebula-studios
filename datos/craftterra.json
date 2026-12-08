@@ -1,5 +1,5 @@
 {
- "actualizado": 1796745673404,
+ "actualizado": 1796750480068,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -297,6 +297,42 @@
   "sin_descubrir": 21
  },
  "ruletas": [
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "HUESOS INQUIETOS",
+   "texto": [
+    "Al matar a un esqueleto, sus huesos caen al suelo",
+    "y a los 5 segundos se vuelve a levantar.",
+    "Solo muere de verdad la segunda vez."
+   ],
+   "cuando": 1796750026871
+  },
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "ESQUELETOS CERTEROS",
+   "texto": [
+    "Las flechas de los esqueletos hacen un 50 % más de daño."
+   ],
+   "cuando": 1796749978467
+  },
+  {
+   "color": "naranja",
+   "nombre": "Naranja",
+   "categoria": "CAMBIOS DE DIFICULTAD",
+   "hex": "#ff8c1e",
+   "titulo": "ARQUEROS ARMADOS I",
+   "texto": [
+    "Los esqueletos llevan arco Poder I",
+    "y una pieza de armadura de hierro."
+   ],
+   "cuando": 1796749962668
+  },
   {
    "color": "amarilla",
    "nombre": "Amarilla",
@@ -744,39 +780,6 @@
     "Cuando ardes, el fuego dura 1 minuto más."
    ],
    "cuando": 1796510995650
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "BENDICIÓN",
-   "texto": [
-    "Todos: Regeneración I, Prisa II y Suerte durante 10 minutos."
-   ],
-   "cuando": 1796510532087
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Seguid Luchando",
-   "texto": [
-    "No le escucheis, seguid luchando y derrotad a su subdito, necesitamos respuestas de como salir de esta isla"
-   ],
-   "cuando": 1796510506782
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Mensaje del Rey Oscuro",
-   "texto": [
-    "Y estos son los que SUPUESTAMENTE me tienen que derrotar? Jajajaja, no me hagais reir, ni si quiera pasareis de mi primer subdito, asi que no me tengo que preocupar, Ignarok os esta esperando"
-   ],
-   "cuando": 1796510472381
   }
  ]
 }
