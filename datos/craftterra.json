@@ -1,5 +1,5 @@
 {
- "actualizado": 1796750480068,
+ "actualizado": 1796752873560,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -297,6 +297,21 @@
   "sin_descubrir": 21
  },
  "ruletas": [
+  {
+   "color": "azul",
+   "nombre": "Azul",
+   "categoria": "NUEVAS ESTRUCTURAS",
+   "hex": "#3c6eff",
+   "titulo": "MAZMORRA",
+   "texto": [
+    "Se ha abierto las Catacumbas del Rey.",
+    "Tres niveles de tumbas bajo un cementerio flotante.",
+    "En la tumba del Rey descansa el Cáliz del Rey.",
+    "Hay una entrada en cada zona (mira la barra de arriba).",
+    "Al entrar el primero, quedan 30 minutos; luego se cierra y os echa."
+   ],
+   "cuando": 1796752554644
+  },
   {
    "color": "naranja",
    "nombre": "Naranja",
@@ -769,17 +784,6 @@
     "Se otorga fuerza 1 a todos los jugadores"
    ],
    "cuando": 1796511128701
-  },
-  {
-   "color": "naranja",
-   "nombre": "Naranja",
-   "categoria": "CAMBIOS DE DIFICULTAD",
-   "hex": "#ff8c1e",
-   "titulo": "LLAMAS ETERNAS",
-   "texto": [
-    "Cuando ardes, el fuego dura 1 minuto más."
-   ],
-   "cuando": 1796510995650
   }
  ]
 }
