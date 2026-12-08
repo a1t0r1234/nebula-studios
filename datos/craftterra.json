@@ -1,5 +1,5 @@
 {
- "actualizado": 1796740274390,
+ "actualizado": 1796744474388,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -289,6 +289,18 @@
   "sin_descubrir": 22
  },
  "ruletas": [
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Ha caído en X 2460 · Z 2260",
+   "texto": [
+    "Un cargamento ha caído en X 2460 · Y 350 · Z 2260.",
+    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
+   ],
+   "cuando": 1796744166171
+  },
   {
    "color": "azul",
    "nombre": "Azul",
@@ -750,17 +762,6 @@
     "Hoy iremos a por el primero de los subditos del Rey Oscuro, hay que recordar cual es nuestro objetivo, buscar la forma de eliminar las barreras que nos retienen en esta isla, necesitamos respuestas, asi que habra que derrotarlo"
    ],
    "cuando": 1796509664402
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Hoy es el dia...",
-   "texto": [
-    "Hoy os enfrentareis a mi primer subdito IGNAROK, no creais que se os hara facil, estad preparados, lo necesitareis para esta noche...."
-   ],
-   "cuando": 1796480915859
   }
  ]
 }
