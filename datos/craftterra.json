@@ -1,5 +1,5 @@
 {
- "actualizado": 1796744474388,
+ "actualizado": 1796745673404,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -238,6 +238,14 @@
     "dano": 1
    },
    {
+    "id": "creeper_cepo",
+    "nombre": "Creeper Cepo",
+    "color": "#8ad06a",
+    "zona": "Nuevo cepo",
+    "vida": 20,
+    "dano": 0
+   },
+   {
     "id": "espectro_maldito",
     "nombre": "Espectro Maldito",
     "color": "#b98cff",
@@ -286,9 +294,62 @@
     "dano": 7
    }
   ],
-  "sin_descubrir": 22
+  "sin_descubrir": 21
  },
  "ruletas": [
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "CREEPER CEPO",
+   "texto": [
+    "Creeper Cepo · ya aparece por la isla.",
+    "Cuando explota te atrapa como un cepo y te obliga a pulsar",
+    "las teclas que salen en pantalla. Cada fallo te hace daño."
+   ],
+   "cuando": 1796745151764
+  },
+  {
+   "color": "amarilla",
+   "nombre": "Amarilla",
+   "categoria": "NUEVAS CRIATURAS",
+   "hex": "#fadc3c",
+   "titulo": "CREEPER NUCLEAR",
+   "texto": [
+    "Al romper una mesa de crafteo puede salir uno (5 %). 500 de vida y una",
+    "explosión enorme que ignora escudos. Corre."
+   ],
+   "cuando": 1796745123165
+  },
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "ARCO SOLAR",
+   "texto": [
+    "Arco Solar (Forja Dracónica)",
+    "Con: 1 Arco, 3 Escama de dragón, 8 Polvo de blaze.",
+    "La receta, con sus cantidades, en /recetas."
+   ],
+   "cuando": 1796745109126
+  },
+  {
+   "color": "azul",
+   "nombre": "Azul",
+   "categoria": "NUEVAS ESTRUCTURAS",
+   "hex": "#3c6eff",
+   "titulo": "MAZMORRA",
+   "texto": [
+    "Se ha abierto la Mansión del Olvido.",
+    "Una mansión encantada donde el tiempo se ha parado.",
+    "En la cámara del reloj espera el Reloj del Olvido.",
+    "Hay una entrada en cada zona (mira la barra de arriba).",
+    "Al entrar el primero, quedan 30 minutos; luego se cierra y os echa."
+   ],
+   "cuando": 1796745093768
+  },
   {
    "color": "verde",
    "nombre": "Verde",
@@ -716,52 +777,6 @@
     "Y estos son los que SUPUESTAMENTE me tienen que derrotar? Jajajaja, no me hagais reir, ni si quiera pasareis de mi primer subdito, asi que no me tengo que preocupar, Ignarok os esta esperando"
    ],
    "cuando": 1796510472381
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Nada os llena",
-   "texto": [
-    "El Rey Oscuro os maldice con su hambre.",
-    "Durante 8:00 tendréis Hambre III",
-    "y la comida apenas os saciará. Guardad provisiones."
-   ],
-   "cuando": 1796510358534
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Entrad dentro del portal",
-   "texto": [
-    "Esta en el pueblo principal"
-   ],
-   "cuando": 1796509733251
-  },
-  {
-   "color": "morada",
-   "nombre": "Morada",
-   "categoria": "NUEVAS DIMENSIONES",
-   "hex": "#aa5aff",
-   "titulo": "Una nueva dimension se ha desbloqueado...",
-   "texto": [
-    "Ahora el Nether esta activo"
-   ],
-   "cuando": 1796509698404
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Ha llegado el momento",
-   "texto": [
-    "Hoy iremos a por el primero de los subditos del Rey Oscuro, hay que recordar cual es nuestro objetivo, buscar la forma de eliminar las barreras que nos retienen en esta isla, necesitamos respuestas, asi que habra que derrotarlo"
-   ],
-   "cuando": 1796509664402
   }
  ]
 }
