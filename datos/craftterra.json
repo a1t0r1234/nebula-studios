@@ -1,5 +1,5 @@
 {
- "actualizado": 1796689877849,
+ "actualizado": 1796740274390,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -289,6 +289,21 @@
   "sin_descubrir": 22
  },
  "ruletas": [
+  {
+   "color": "azul",
+   "nombre": "Azul",
+   "categoria": "NUEVAS ESTRUCTURAS",
+   "hex": "#3c6eff",
+   "titulo": "MAZMORRA",
+   "texto": [
+    "Se ha abierto la Ciudadela de Ceniza.",
+    "Una fortaleza de piedra negra sobre una isla volcánica.",
+    "En el trono de ceniza late el Corazón de Ceniza.",
+    "Hay una entrada en cada zona (mira la barra de arriba).",
+    "Al entrar el primero, quedan 30 minutos; luego se cierra y os echa."
+   ],
+   "cuando": 1796739951526
+  },
   {
    "color": "azul",
    "nombre": "Azul",
@@ -746,18 +761,6 @@
     "Hoy os enfrentareis a mi primer subdito IGNAROK, no creais que se os hara facil, estad preparados, lo necesitareis para esta noche...."
    ],
    "cuando": 1796480915859
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Ha caído en X 3984 · Z 4070",
-   "texto": [
-    "Un cargamento ha caído en X 3984 · Y 312 · Z 4070.",
-    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
-   ],
-   "cuando": 1796432718602
   }
  ]
 }
