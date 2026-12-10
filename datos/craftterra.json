@@ -1,5 +1,5 @@
 {
- "actualizado": 1796752873560,
+ "actualizado": 1796904673875,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -12,7 +12,8 @@
  "mostrar_launcher": false,
  "enlaces": {
   "discord": "",
-  "youtube": ""
+  "youtube": "",
+  "instagram": "https://www.instagram.com/nebulas_studios"
  },
  "normas": [],
  "comandos": [
