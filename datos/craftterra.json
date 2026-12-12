@@ -1,5 +1,5 @@
 {
- "actualizado": 1796904673875,
+ "actualizado": 1797091877250,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -210,6 +210,78 @@
     "Además puedes guardar 2 sitios propios.",
     "La receta, en /recetas."
    ]
+  },
+  {
+   "id": "mejora_ceniza",
+   "nombre": "Mejora de Ceniza",
+   "imagen": "mejora_ceniza_1.png",
+   "pasos": [
+    {
+     "ingredientes": [
+      {
+       "cantidad": 9,
+       "nombre": "Ceniza Viva"
+      }
+     ],
+     "imagen": "mejora_ceniza_1.png",
+     "titulo": "Ceniza Viva compactada",
+     "como": "Mesa de crafteo"
+    },
+    {
+     "ingredientes": [
+      {
+       "cantidad": 4,
+       "nombre": "Ceniza Viva compactada"
+      },
+      {
+       "cantidad": 2,
+       "nombre": "Lingote Espectral"
+      }
+     ],
+     "imagen": "mejora_ceniza_2.png",
+     "titulo": "Lingote de Ceniza",
+     "como": "Mesa de crafteo"
+    },
+    {
+     "ingredientes": [
+      {
+       "cantidad": 5,
+       "nombre": "Núcleo de Magma"
+      },
+      {
+       "cantidad": 1,
+       "nombre": "Diamante"
+      }
+     ],
+     "imagen": "mejora_ceniza_3.png",
+     "titulo": "Plantilla de mejora de Ceniza",
+     "como": "Mesa de crafteo"
+    },
+    {
+     "ingredientes": [
+      {
+       "cantidad": 1,
+       "nombre": "Plantilla de mejora de Ceniza"
+      },
+      {
+       "cantidad": 1,
+       "nombre": "Peto de netherita"
+      },
+      {
+       "cantidad": 1,
+       "nombre": "Lingote de Ceniza"
+      }
+     ],
+     "imagen": "mejora_ceniza_4.png",
+     "titulo": "Pechera de Ceniza",
+     "como": "Mesa de herrería",
+     "nota": "Igual con cada pieza: Casco de Ceniza, Pechera de Ceniza, Pantalones de Ceniza, Botas de Ceniza, Pico de Ceniza, Hacha de Ceniza, Pala de Ceniza"
+    }
+   ],
+   "ingredientes": [],
+   "descripcion": [
+    "Mejora las piezas de netherita en 4 pasos."
+   ]
   }
  ],
  "bestiario": {
@@ -298,6 +370,22 @@
   "sin_descubrir": 21
  },
  "ruletas": [
+  {
+   "color": "celeste",
+   "nombre": "Celeste",
+   "categoria": "DESCUBRIMIENTOS",
+   "hex": "#6edcfa",
+   "titulo": "MEJORA DE CENIZA",
+   "texto": [
+    "Mejora de Ceniza (sobre piezas Espectrales)",
+    "1. 9 Ceniza Viva → Compacto",
+    "2. 4 Compactos → Lingote",
+    "3. Núcleos de Magma → Plantilla",
+    "4. Mesa de herrería: Plantilla + pieza + Lingote",
+    "Cada paso, con su imagen, en /recetas."
+   ],
+   "cuando": 1797091547639
+  },
   {
    "color": "azul",
    "nombre": "Azul",
@@ -774,17 +862,6 @@
     "y la comida apenas os saciará. Guardad provisiones."
    ],
    "cuando": 1796511382607
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Bendicion",
-   "texto": [
-    "Se otorga fuerza 1 a todos los jugadores"
-   ],
-   "cuando": 1796511128701
   }
  ]
 }
