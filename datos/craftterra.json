@@ -1,5 +1,5 @@
 {
- "actualizado": 1797091877250,
+ "actualizado": 1797365474361,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -370,6 +370,31 @@
   "sin_descubrir": 21
  },
  "ruletas": [
+  {
+   "color": "roja",
+   "nombre": "Roja",
+   "categoria": "MOMENTOS OSCUROS",
+   "hex": "#e61e28",
+   "titulo": "Bajad a Y -1 o más abajo",
+   "texto": [
+    "El Rey Oscuro hunde su mano en la tierra...",
+    "Tenéis 5:00 para bajar a Y -1 o más abajo.",
+    "Después, durante 2:00, quien siga arriba sufrirá."
+   ],
+   "cuando": 1797365130570
+  },
+  {
+   "color": "verde",
+   "nombre": "Verde",
+   "categoria": "DROPS Y MENSAJES",
+   "hex": "#5adc5a",
+   "titulo": "Ha caído en X 3984 · Z 4070",
+   "texto": [
+    "Un cargamento ha caído en X 3984 · Y 312 · Z 4070.",
+    "Sigue el globo (lo verás marcado en pantalla). Se abre 5:00 después de activarlo con clic derecho."
+   ],
+   "cuando": 1797365050019
+  },
   {
    "color": "celeste",
    "nombre": "Celeste",
@@ -838,30 +863,6 @@
     "/tienda"
    ],
    "cuando": 1796512184528
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Tienda Actualizada",
-   "texto": [
-    "/tienda"
-   ],
-   "cuando": 1796512128377
-  },
-  {
-   "color": "roja",
-   "nombre": "Roja",
-   "categoria": "MOMENTOS OSCUROS",
-   "hex": "#e61e28",
-   "titulo": "Nada os llena",
-   "texto": [
-    "El Rey Oscuro os maldice con su hambre.",
-    "Durante 8:00 tendréis Hambre III",
-    "y la comida apenas os saciará. Guardad provisiones."
-   ],
-   "cuando": 1796511382607
   }
  ]
 }
