@@ -1,5 +1,5 @@
 {
- "actualizado": 1797365474361,
+ "actualizado": 1797366074335,
  "servidor": {
   "direccion": "rails-accesses.tun.ply.gg:3411",
   "version": "Minecraft 1.21.11 · Fabric",
@@ -370,6 +370,21 @@
   "sin_descubrir": 21
  },
  "ruletas": [
+  {
+   "color": "azul",
+   "nombre": "Azul",
+   "categoria": "NUEVAS ESTRUCTURAS",
+   "hex": "#3c6eff",
+   "titulo": "MAZMORRA",
+   "texto": [
+    "Se ha abierto el Barco Fantasma.",
+    "Un galeón maldito varado en una laguna de niebla.",
+    "En el camarote del capitán arde el Farol Fantasma.",
+    "Hay una entrada en cada zona (mira la barra de arriba).",
+    "Al entrar el primero, quedan 30 minutos; luego se cierra y os echa."
+   ],
+   "cuando": 1797365481084
+  },
   {
    "color": "roja",
    "nombre": "Roja",
@@ -852,17 +867,6 @@
     "Se les otorga Fuerza II"
    ],
    "cuando": 1796513911218
-  },
-  {
-   "color": "verde",
-   "nombre": "Verde",
-   "categoria": "DROPS Y MENSAJES",
-   "hex": "#5adc5a",
-   "titulo": "Tienda Actualizada",
-   "texto": [
-    "/tienda"
-   ],
-   "cuando": 1796512184528
   }
  ]
 }
